@@ -8,7 +8,7 @@ require __DIR__ . '/app/bootstrap.php';
 $sliderScripts = [
     'js/masterslider/jquery.easing.min.js',
     'js/masterslider/masterslider.min.js',
-    'js/owl-carousel/owl.carousel.js',
+    'js/owl-carousel/owl.carousel.min.js',
     'js/owl-carousel/custom.js',
 ];
 
