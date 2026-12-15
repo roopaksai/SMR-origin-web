@@ -1,0 +1,93 @@
+# ============================================================================
+# SMR Agro Nutrients - Apache configuration
+# Production host: GoDaddy shared hosting, Apache + PHP 8.3, document root here.
+# If Apache ever refuses these directives, comment the <IfModule> blocks out
+# and switch the site to the ?page= style fallback.
+# ============================================================================
+
+Options -Indexes
+DirectoryIndex index.php index.html
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteBase /
+
+    # --- Internal folders are never served raw -------------------------------
+    RewriteRule ^(app|data)(/|$) - [F,L]
+
+    # --- One canonical host: https://www.smragronutrients.com ----------------
+    # Local development hosts are left alone.
+    RewriteCond %{HTTP_HOST} (^|\.)smragronutrients\.com$ [NC]
+    RewriteCond %{HTTPS} !=on [OR]
+    RewriteCond %{HTTP_HOST} !^www\. [NC]
+    RewriteRule ^ https://www.smragronutrients.com%{REQUEST_URI} [R=301,L]
+
+    # --- Clean URLs ----------------------------------------------------------
+    RewriteRule ^products/([a-z0-9\-]+)/?$  product.php?slug=$1   [L,QSA]
+    RewriteRule ^products/?$                products.php           [L,QSA]
+    RewriteRule ^gallery/events/?$          gallery.php?view=events [L,QSA]
+    RewriteRule ^gallery/?$                 gallery.php            [L,QSA]
+    RewriteRule ^about/?$                   about.php              [L,QSA]
+    RewriteRule ^contact/?$                 contact.php            [L,QSA]
+    RewriteRule ^sitemap\.xml$              sitemap.php            [L]
+</IfModule>
+
+# --- Legacy URLs: permanent redirects so existing rankings survive -----------
+Redirect 301 /index.html          /
+Redirect 301 /products.html       /products
+Redirect 301 /about.html          /about
+Redirect 301 /contact.html        /contact
+Redirect 301 /image_gal.html      /gallery
+Redirect 301 /event_gal.html      /gallery/events
+Redirect 301 /video_gal.html      /gallery/events
+
+Redirect 301 /noble_mono.html     /products/noble
+Redirect 301 /honor_mono.html     /products/noble
+Redirect 301 /emerald_pota.html   /products/emerald
+Redirect 301 /zest_mono.html      /products/zest
+Redirect 301 /rank_cal.html       /products/rank
+Redirect 301 /lush_pota.html      /products/lush
+Redirect 301 /star_pota.html      /products/star
+Redirect 301 /praise.html         /products/praise
+Redirect 301 /magsul.html         /products/magsul
+Redirect 301 /s_bor.html          /products/boron
+Redirect 301 /s_zinc.html         /products/zinc
+
+# Theme demo and duplicate pages: gone, not redirected.
+Redirect gone /index9.html
+Redirect gone /products2.html
+Redirect gone /products3.html
+Redirect gone /water_sol_comp.html
+Redirect gone /water_sol_fer.html
+Redirect gone /water_sol_spec.html
+Redirect gone /products15-01-2026.html
+Redirect gone /index_26-01-2026.html
+
+ErrorDocument 404 /404.php
+
+# --- Security headers --------------------------------------------------------
+<IfModule mod_headers.c>
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set X-Frame-Options "SAMEORIGIN"
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>
+
+# --- Compression -------------------------------------------------------------
+<IfModule mod_deflate.c>
+    AddOutputFilterByType DEFLATE text/html text/plain text/css text/xml
+    AddOutputFilterByType DEFLATE application/javascript application/json
+    AddOutputFilterByType DEFLATE application/xml image/svg+xml
+</IfModule>
+
+# --- Browser caching ---------------------------------------------------------
+<IfModule mod_expires.c>
+    ExpiresActive On
+    ExpiresByType text/css                    "access plus 6 months"
+    ExpiresByType application/javascript      "access plus 6 months"
+    ExpiresByType image/jpeg                  "access plus 6 months"
+    ExpiresByType image/png                   "access plus 6 months"
+    ExpiresByType image/webp                  "access plus 6 months"
+    ExpiresByType image/svg+xml               "access plus 6 months"
+    ExpiresByType font/woff2                  "access plus 1 year"
+    ExpiresByType text/html                   "access plus 0 seconds"
+</IfModule>

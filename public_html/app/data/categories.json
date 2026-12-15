@@ -1,0 +1,22 @@
+[
+    {
+        "slug": "water-soluble-speciality",
+        "name": "100% WATER SOLUBLE FERTILIZERS",
+        "order": 10
+    },
+    {
+        "slug": "secondary-nutrients",
+        "name": "SECONDARY NUTRIENT FERTILIZERS",
+        "order": 20
+    },
+    {
+        "slug": "micro-nutrients",
+        "name": "MICRO NUTRIENTS",
+        "order": 30
+    },
+    {
+        "slug": "organic-products",
+        "name": "ORGANIC PRODUCTS",
+        "order": 40
+    }
+]

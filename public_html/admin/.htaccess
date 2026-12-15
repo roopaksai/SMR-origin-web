@@ -1,0 +1,6 @@
+# Admin area: never indexed, never cached.
+<IfModule mod_headers.c>
+    Header always set X-Robots-Tag "noindex, nofollow, noarchive"
+    Header always set Cache-Control "no-store, max-age=0"
+</IfModule>
+Options -Indexes

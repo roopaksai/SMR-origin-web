@@ -1,0 +1,199 @@
+/* ==========================================================================
+   SMR Agro Nutrients - project styles
+   Everything the theme does not already provide. Brand green: #23A455
+   ========================================================================== */
+
+/* --- Product detail ------------------------------------------------------ */
+.product-title {
+    font-size: 22px;
+    line-height: 1.35;
+    font-weight: 700;
+    color: #272727;
+    margin-bottom: 8px;
+}
+
+/* Replaces the old images/title-botton-shape.png that 404'd on every page. */
+.title-rule {
+    width: 120px;
+    height: 4px;
+    border-radius: 2px;
+    background: #23A455;
+    margin-bottom: 14px;
+}
+
+.product-copy {
+    color: #000;
+    text-align: justify;
+    margin-bottom: 14px;
+}
+
+.product-list {
+    color: #000;
+    padding-left: 22px;
+    margin: 0 0 18px;
+}
+
+.product-list li {
+    list-style-type: square;
+    margin-bottom: 8px;
+    line-height: 1.6;
+}
+
+.product-hero {
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+}
+
+/* --- Product cards (listing, related products) --------------------------- */
+.product-card {
+    margin-bottom: 30px;
+}
+
+.product-card a {
+    display: block;
+    background: #fff;
+    border: 1px solid #e6e6e6;
+    border-radius: 4px;
+    overflow: hidden;
+    transition: box-shadow .2s ease, transform .2s ease;
+}
+
+.product-card a:hover,
+.product-card a:focus {
+    box-shadow: 0 8px 24px rgba(0, 0, 0, .10);
+    transform: translateY(-2px);
+    text-decoration: none;
+}
+
+.product-card-image {
+    background: #f7f8f6;
+    padding: 18px;
+    text-align: center;
+}
+
+.product-card-image img {
+    max-width: 100%;
+    height: auto;
+}
+
+.product-card-body {
+    padding: 14px 16px 16px;
+    border-top: 1px solid #e6e6e6;
+}
+
+.product-card-body h3 {
+    font-size: 14px;
+    line-height: 1.4;
+    margin: 0 0 8px;
+    color: #272727;
+    min-height: 40px;
+}
+
+.product-card-more {
+    font-size: 13px;
+    font-weight: 700;
+    color: #23A455;
+    text-transform: uppercase;
+    letter-spacing: .02em;
+}
+
+/* --- Category filter links ----------------------------------------------- */
+.product-filters {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 30px;
+    text-align: center;
+}
+
+.product-filters li {
+    display: inline-block;
+    margin: 0 6px 10px;
+}
+
+.product-filters a {
+    display: inline-block;
+    padding: 9px 18px;
+    border: 1px solid #dcdcdc;
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #444;
+    text-transform: uppercase;
+}
+
+.product-filters a:hover,
+.product-filters a.current {
+    background: #23A455;
+    border-color: #23A455;
+    color: #fff;
+    text-decoration: none;
+}
+
+/* --- Contact form -------------------------------------------------------- */
+.smr-form label {
+    display: block;
+    margin: 14px 0 6px;
+    font-size: 13px;
+    font-weight: 700;
+    color: #444;
+    text-transform: uppercase;
+    letter-spacing: .02em;
+}
+
+.smr-form input[type="text"],
+.smr-form input[type="tel"],
+.smr-form input[type="email"],
+.smr-form textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    font-size: 15px;
+    color: #222;
+    background: #fff;
+}
+
+.smr-form input:focus,
+.smr-form textarea:focus {
+    border-color: #23A455;
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(35, 164, 85, .15);
+}
+
+.smr-form button {
+    margin-top: 20px;
+}
+
+.smr-error {
+    display: block;
+    margin-top: 5px;
+    font-size: 13px;
+    color: #c0392b;
+}
+
+/* Hidden from people, filled in by bots. */
+.smr-honeypot {
+    position: absolute !important;
+    left: -9999px !important;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+}
+
+.smr-map {
+    margin-top: 20px;
+    border: 1px solid #e6e6e6;
+    line-height: 0;
+}
+
+/* --- Small screen corrections -------------------------------------------- */
+@media (max-width: 767px) {
+    .product-title {
+        font-size: 19px;
+    }
+
+    .product-hero {
+        margin-top: 24px;
+    }
+}
