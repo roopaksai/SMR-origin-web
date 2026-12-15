@@ -11,6 +11,6 @@
 </main>
 
 <?php require APP_ROOT . '/views/partials/footer.php'; ?>
-<?php require APP_ROOT . '/views/partials/scripts.php'; ?>
+<script src="<?= e(asset('js/site.js')) ?>" defer></script>
 </body>
 </html>

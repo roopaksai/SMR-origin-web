@@ -1,2 +1,29 @@
+# Local development only
 .tools/
+serve.bat
+_jstest.html
+
+# Trash/legacy
 _trash/
+
+# Original unoptimized images (replaced by WebP)
+public_html/images/*.jpg
+public_html/images/big_*.png
+public_html/images/eme_prod.jpg
+public_html/images/prod*.png
+public_html/images/rank_prod.png
+public_html/images/transparent-bg1.png
+public_html/images/smr_*_prod.png
+
+# Unused leaflets (pesticide labels, not SMR products)
+public_html/leaflets-smragro/*.pdf
+public_html/leaflets-smragro/*.zip
+!public_html/leaflets-smragro/smr-pdf/Broucher.pdf
+
+# One-time migration scripts
+public_html/app/tools/migrate-products.php
+public_html/app/tools/extract-content.php
+public_html/app/tools/set-password.php
+
+# Removed partials
+public_html/app/views/partials/scripts.php

@@ -12,13 +12,13 @@ declare(strict_types=1);
 require __DIR__ . '/../bootstrap.php';
 
 $files = [
-    'images/slide1.jpg',
-    'images/slide2.jpg',
-    'images/header-img1.jpg',
-    'images/footerbg3.jpg',
-    'images/abt-img1.jpg',
-    'images/abt-img2.jpg',
-    'images/abt-img3.jpg',
+    'images/big_2star_prod.png',
+    'images/big_emerald_prod.png',
+    'images/big_smr_mag_prod.png',
+    'images/big_smrboron_prod.png',
+    'images/big_smrzinc_prod.png',
+    'images/big_ultramax_prod.png',
+    'images/big_zest_prod.png',
 ];
 
 $webp = function_exists('imagewebp') && (gd_info()['WebP Support'] ?? false);
