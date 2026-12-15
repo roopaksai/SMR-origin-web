@@ -14,11 +14,21 @@ $catIcons    = [
     'organic-products'         => '<path d="M12 22V12"/><path d="M12 12c0-5 3-8 8-8 0 5-3 8-8 8z"/><path d="M12 14c0-4-2.5-6.5-6.5-6.5C5.5 11.5 8 14 12 14z"/>',
 ];
 ?>
-<section class="hero">
-  <img class="hero__media" src="<?= e(asset('images/slide1.webp')) ?>" alt="" fetchpriority="high">
+<section class="hero" id="hero">
+  <div class="hero__media" aria-hidden="true">
+    <img src="<?= e(asset('images/slide1.webp')) ?>" alt="" fetchpriority="high" data-index="0">
+    <img src="<?= e(asset('images/slide2.webp')) ?>" alt="" data-index="1">
+    <img src="<?= e(asset('images/header-img1.webp')) ?>" alt="" data-index="2">
+    <img src="<?= e(asset('images/footerbg3.webp')) ?>" alt="" data-index="3">
+  </div>
+  <button type="button" class="hero__nav hero__nav--prev" aria-label="Previous slide">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+  </button>
+  <button type="button" class="hero__nav hero__nav--next" aria-label="Next slide">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+  </button>
   <div class="container">
     <div class="hero__inner">
-      <span class="hero__eyebrow">SMR Agro Nutrients &middot; JAGATHI</span>
       <h1>Best Quality <em>Nutrients</em> &amp; Services</h1>
       <p><?= e(Settings::get('tagline')) ?>.</p>
       <div class="hero__actions">

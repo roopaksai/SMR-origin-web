@@ -198,6 +198,17 @@ ul { margin: 0 0 1em; padding-left: 1.15em; }
 .btn--dark { background: var(--ink); }
 .btn--dark:hover { background: #24352b; }
 
+.btn--download {
+    background: transparent;
+    border-color: var(--green);
+    color: var(--green);
+}
+.btn--download:hover {
+    background: var(--green);
+    color: #fff;
+    border-color: var(--green);
+}
+
 .btn--sm { min-height: 38px; padding: 8px 16px; font-size: 13px; }
 .btn--block { width: 100%; }
 
@@ -351,8 +362,21 @@ ul { margin: 0 0 1em; padding-left: 1.15em; }
     z-index: -2;
     width: 100%;
     height: 100%;
-    object-fit: cover;
+    display: flex;
+    transition: transform 1.2s cubic-bezier(.25,.46,.45,.94);
+    will-change: transform;
 }
+.hero__media img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0;
+    transition: opacity 1.2s ease;
+    will-change: opacity, transform;
+}
+.hero__media img.is-active { opacity: 1; }
 .hero::before {
     content: "";
     position: absolute;
@@ -402,6 +426,44 @@ ul { margin: 0 0 1em; padding-left: 1.15em; }
 }
 .hero__facts li { display: flex; align-items: center; gap: 9px; font-size: 14px; color: #DCE7E0; }
 .hero__facts svg { width: 18px; height: 18px; color: #9BE7B8; }
+
+/* Hero navigation arrows */
+.hero__nav {
+    position: absolute;
+    top: 50%;
+    z-index: 10;
+    display: grid;
+    place-items: center;
+    width: 56px;
+    height: 56px;
+    padding: 0;
+    border: 1px solid rgba(255, 255, 255, .28);
+    border-radius: 50%;
+    background: rgba(10, 22, 15, .6);
+    color: #fff;
+    cursor: pointer;
+    transform: translateY(-50%);
+    transition: background .15s ease, border-color .15s ease, transform .15s ease;
+}
+.hero__nav:hover {
+    background: var(--green);
+    border-color: var(--green);
+    transform: translateY(-50%) scale(1.05);
+}
+.hero__nav:focus-visible {
+    outline: 3px solid var(--green);
+    outline-offset: 3px;
+}
+.hero__nav svg { width: 22px; height: 22px; }
+.hero__nav--prev { left: 32px; }
+.hero__nav--next { right: 32px; }
+
+@media (max-width: 900px) {
+    .hero__nav { width: 48px; height: 48px; }
+    .hero__nav--prev { left: 16px; }
+    .hero__nav--next { right: 16px; }
+    .hero__nav svg { width: 20px; height: 20px; }
+}
 
 /* --- Stat strip ---------------------------------------------------------- */
 .stats {

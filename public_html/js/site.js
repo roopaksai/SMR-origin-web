@@ -5,6 +5,79 @@
     var header = document.getElementById('site-header');
     var toggle = document.getElementById('nav-toggle');
 
+    /* --- Hero carousel + parallax ---------------------------------------- */
+    var hero = document.getElementById('hero');
+    var heroMedia = hero ? hero.querySelector('.hero__media') : null;
+    var heroImages = heroMedia ? Array.prototype.slice.call(heroMedia.querySelectorAll('img')) : [];
+    var heroPrevBtn = hero ? hero.querySelector('.hero__nav--prev') : null;
+    var heroNextBtn = hero ? hero.querySelector('.hero__nav--next') : null;
+    var heroIndex = 0;
+    var heroTimer = null;
+    var HERO_INTERVAL = 6000; // ms
+
+    function heroShow(next) {
+        heroIndex = (next + heroImages.length) % heroImages.length;
+        heroImages.forEach(function (img, i) {
+            img.classList.toggle('is-active', i === heroIndex);
+        });
+        // Parallax offset: shift images slightly based on index for depth feel
+        if (heroMedia) {
+            heroMedia.style.transform = 'translateX(' + (-heroIndex * 100) + '%)';
+        }
+    }
+
+    function heroNext() { heroShow(heroIndex + 1); }
+    function heroPrev() { heroShow(heroIndex - 1); }
+
+    function heroStart() {
+        if (heroImages.length <= 1) { return; }
+        heroTimer = setInterval(heroNext, HERO_INTERVAL);
+    }
+
+    function heroStop() {
+        if (heroTimer) { clearInterval(heroTimer); heroTimer = null; }
+    }
+
+    if (hero && heroImages.length > 1) {
+        heroShow(0);
+        heroStart();
+
+        // Arrow navigation
+        if (heroPrevBtn) {
+            heroPrevBtn.addEventListener('click', function () {
+                heroStop();
+                heroPrev();
+                heroStart();
+            });
+        }
+        if (heroNextBtn) {
+            heroNextBtn.addEventListener('click', function () {
+                heroStop();
+                heroNext();
+                heroStart();
+            });
+        }
+
+        // Pause on hover/focus
+        hero.addEventListener('mouseenter', heroStop);
+        hero.addEventListener('mouseleave', heroStart);
+        hero.addEventListener('focusin', heroStop);
+        hero.addEventListener('focusout', heroStart);
+
+        // Parallax on scroll (respects prefers-reduced-motion)
+        var prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        if (!prefersReduced) {
+            window.addEventListener('scroll', function () {
+                var rect = hero.getBoundingClientRect();
+                var viewportHeight = window.innerHeight;
+                if (rect.bottom < 0 || rect.top > viewportHeight) { return; }
+                var progress = 1 - (rect.top / viewportHeight); // 0..1 as hero passes
+                var y = Math.round(progress * 120); // max 120px shift
+                heroMedia.style.transform = 'translateX(' + (-heroIndex * 100) + '%) translateY(' + y + 'px)';
+            }, { passive: true });
+        }
+    }
+
     /* --- Mobile menu ------------------------------------------------------ */
     if (header && toggle) {
         toggle.addEventListener('click', function () {

@@ -15,6 +15,7 @@ $files = [
     'images/slide1.jpg',
     'images/slide2.jpg',
     'images/header-img1.jpg',
+    'images/footerbg3.jpg',
     'images/abt-img1.jpg',
     'images/abt-img2.jpg',
     'images/abt-img3.jpg',

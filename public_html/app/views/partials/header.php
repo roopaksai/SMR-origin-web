@@ -86,6 +86,10 @@ $address = Settings::address();
     </nav>
 
     <div class="header__actions">
+      <a class="btn btn--sm btn--outline btn--download" href="<?= e(asset('leaflets-smragro/smr-pdf/Broucher.pdf')) ?>" download="SMR-Agro-Nutrients-Brochure.pdf" aria-label="Download brochure">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+        <span>Brochure</span>
+      </a>
       <a class="btn btn--sm btn--enquire" href="<?= e(url('contact')) ?>">Send enquiry</a>
       <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
         <svg class="icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
