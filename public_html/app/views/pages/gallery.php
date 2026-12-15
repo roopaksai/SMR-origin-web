@@ -2,6 +2,7 @@
 /**
  * Both galleries read a folder, so dropping a new photo into
  * images/img_gal/<folder>/ makes it appear — no markup to edit.
+ * Thumbs in _thumbs/ keep the grid light; app/tools/make-thumbs.php builds them.
  *
  * @var string $folder   e.g. images/img_gal/opening
  * @var string $heading  page heading
@@ -15,58 +16,55 @@ $lead    = $lead ?? 'NEW FACTORY';
 $paths = glob(WEB_ROOT . '/' . $folder . '/*.{jpg,jpeg,png,JPG,JPEG,PNG}', GLOB_BRACE) ?: [];
 $paths = array_values(array_filter($paths, static fn(string $p): bool => !str_contains(basename($p), '.psd')));
 natsort($paths);
+
+$thumbDir = dirname($folder) . '/_thumbs/' . basename($folder) . '/';
+$isEvents = $folder === 'images/img_gal/events';
 ?>
-<section>
-  <div class="pagenation-holder">
-    <div class="container">
-      <div class="row">
-        <div class="col-md-6"><h1 class="h4"><?= e($heading) ?></h1></div>
-        <div class="col-md-6 text-right">
-          <div class="pagenation_links">
-            <a href="<?= e(url('')) ?>">Home</a><i> / </i><?= $crumb !== 'Gallery' ? '<a href="' . e(url('gallery')) . '">Gallery</a><i> / </i>' : '' ?><?= e($crumb) ?>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-<div class="clearfix"></div>
-
-<section class="sec-padding">
+<section class="page-head">
   <div class="container">
-    <div class="row">
-      <div class="col-sm-12 text-left nopadding">
-        <h2 class="section-title-small dark uppercase oswald"><?= e($lead) ?></h2>
-        <div class="title-line-3 dark"></div>
-      </div>
-      <div class="clearfix"></div>
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="<?= e(url('')) ?>">Home</a>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+      <?php if ($crumb !== 'Gallery'): ?>
+      <a href="<?= e(url('gallery')) ?>">Gallery</a>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+      <?php endif; ?>
+      <span aria-current="page"><?= e($crumb === 'Gallery' ? 'Image Gallery' : $crumb) ?></span>
+    </nav>
 
-      <div class="demo-full-width">
-        <div id="grid-container" class="cbp">
-          <?php foreach ($paths as $path): ?>
-          <?php
-          $file = basename($path);
-          $src  = url($folder . '/' . $file);
-          ?>
-          <div class="cbp-item web-design">
-            <a href="<?= e($src) ?>" class="cbp-caption cbp-lightbox" data-title="<?= e($lead) ?><br>SMR">
-              <div class="cbp-caption-defaultWrap">
-                <img src="<?= e($src) ?>" alt="<?= e($lead . ' - ' . pathinfo($file, PATHINFO_FILENAME)) ?>" loading="lazy">
-              </div>
-              <div class="cbp-caption-activeWrap">
-                <div class="cbp-l-caption-alignLeft">
-                  <div class="cbp-l-caption-body">
-                    <div class="cbp-l-caption-title"><?= e($lead) ?></div>
-                    <div class="cbp-l-caption-desc">SMR</div>
-                  </div>
-                </div>
-              </div>
-            </a>
-          </div>
-          <?php endforeach; ?>
-        </div>
-      </div>
-    </div>
+    <h1><?= e($heading) ?></h1>
+    <p><?= $isEvents ? 'Photographs from dealer and farmer events.' : 'Photographs of the SMR Agro Nutrients factory at Waddepalli.' ?></p>
+
+    <ul class="chips" style="margin-top:22px">
+      <li><a class="chip <?= $isEvents ? '' : 'is-current' ?>" href="<?= e(url('gallery')) ?>">Image Gallery</a></li>
+      <li><a class="chip <?= $isEvents ? 'is-current' : '' ?>" href="<?= e(url('gallery/events')) ?>">Event Gallery</a></li>
+    </ul>
   </div>
 </section>
-<div class="clearfix"></div>
+
+<section class="section">
+  <div class="container">
+    <?php if ($paths === []): ?>
+    <div class="empty">
+      <h2>No photos here yet</h2>
+      <p>Add images to <?= e($folder) ?> and they appear automatically.</p>
+    </div>
+    <?php else: ?>
+    <div class="gallery-grid" id="gallery">
+      <?php foreach ($paths as $index => $path): ?>
+      <?php
+      $file    = basename($path);
+      $stem    = pathinfo($file, PATHINFO_FILENAME);
+      $thumb   = WEB_ROOT . '/' . $thumbDir . $stem . '.webp';
+      $preview = is_file($thumb) ? url($thumbDir . $stem . '.webp') : url($folder . '/' . $file);
+      $caption = $lead . ' ' . str_pad((string) ($index + 1), 2, '0', STR_PAD_LEFT);
+      ?>
+      <a class="gallery-item" href="<?= e(url($folder . '/' . $file)) ?>" data-caption="<?= e($caption) ?>">
+        <img src="<?= e($preview) ?>" alt="<?= e($lead . ' - SMR Agro Nutrients photo ' . ($index + 1)) ?>" loading="lazy" decoding="async">
+        <span class="gallery-item__cap"><?= e($caption) ?></span>
+      </a>
+      <?php endforeach; ?>
+    </div>
+    <?php endif; ?>
+  </div>
+</section>

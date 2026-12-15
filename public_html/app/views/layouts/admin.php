@@ -24,6 +24,9 @@
   <nav class="admin-side">
     <?php
     $current = basename($_SERVER['SCRIPT_NAME'] ?? '');
+    if ($current === 'product.php') {
+        $current = 'index.php';
+    }
     $items = [
         'index.php'      => 'Products',
         'categories.php' => 'Categories',
@@ -41,7 +44,7 @@
 
   <main class="admin-main">
     <?php foreach (Flash::take() as $flash): ?>
-    <div class="note note-<?= e($flash['type']) ?>"><?= e($flash['message']) ?></div>
+    <div class="note note-<?= e($flash['type']) ?>" role="status"><?= e($flash['message']) ?></div>
     <?php endforeach; ?>
     <?= $content ?>
   </main>

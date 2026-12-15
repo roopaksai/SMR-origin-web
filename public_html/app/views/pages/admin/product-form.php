@@ -18,7 +18,11 @@ $advantages = implode("\n", $product['advantages'] ?? []);
 $crops    = implode(', ', $product['crops'] ?? []);
 $composition = $product['composition'] ?? [];
 ?>
-<h1><?= $isNew ? 'Add product' : 'Edit ' . e($value('name')) ?></h1>
+<h1><?= $isNew ? 'Add product' : 'Edit ' . e($value('name')) ?>
+  <?php if (!$isNew): ?>
+  <span class="badge <?= $value('status') === 'published' ? 'badge-live' : 'badge-draft' ?>" style="vertical-align:middle;margin-left:8px"><?= $value('status') === 'published' ? 'Live' : 'Draft' ?></span>
+  <?php endif; ?>
+</h1>
 <p class="lead">
   <?php if ($isNew): ?>
   Fill in what you have. Saving as a draft keeps it off the website until you publish.

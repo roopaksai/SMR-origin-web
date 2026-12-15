@@ -28,10 +28,4 @@ if ($view === 'events') {
     ];
 }
 
-$data['styles']  = ['js/cubeportfolio/cubeportfolio.min.css'];
-$data['scripts'] = [
-    'js/cubeportfolio/jquery.cubeportfolio.min.js',
-    'js/cubeportfolio/main.js',
-];
-
 View::render('gallery', $data);

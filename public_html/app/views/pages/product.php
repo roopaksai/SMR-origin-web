@@ -15,46 +15,38 @@ $composition = $product['composition'] ?? [];
 $advantages  = $product['advantages'] ?? [];
 $crops       = $product['crops'] ?? [];
 $related     = Products::related($product, 3);
+
+$waDigits = Settings::phoneDigits('whatsapp');
+$waText   = rawurlencode('Hello SMR Agro Nutrients, I would like to know more about ' . $title . '.');
 ?>
-<section>
-  <div class="pagenation-holder">
-    <div class="container">
-      <div class="row">
-        <div class="col-md-6">
-          <h4><?= e($categoryName) ?></h4>
-        </div>
-        <div class="col-md-6 text-right">
-          <div class="pagenation_links">
-            <a href="<?= e(url('')) ?>">Home</a><i> / </i><a href="<?= e(url('products')) ?>">Products</a><i> / </i><?= e($categoryName) ?>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-<div class="clearfix"></div>
-
-<section class="sec-padding">
+<section class="section section--tight">
   <div class="container">
-    <div class="row">
-      <div class="col-md-6 col-sm-12 col-xs-12 bmargin">
-        <h1 class="uppercase less-mar2 product-title"><?= e($title) ?></h1>
-        <div class="title-rule"></div>
-        <div class="clearfix"></div>
-        <br>
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="<?= e(url('')) ?>">Home</a>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+      <a href="<?= e(url('products')) ?>">Products</a>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+      <a href="<?= e(url('products?category=' . $product['category'])) ?>"><?= e($categoryName) ?></a>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+      <span aria-current="page"><?= e((string) $product['name']) ?></span>
+    </nav>
 
-        <?php if (!empty($product['intro'])): ?>
-          <?php foreach ($product['intro'] as $paragraph): ?>
-          <p class="product-copy"><?= e($paragraph) ?></p>
+    <div class="product">
+      <div class="product__body">
+        <h1 class="product__title"><?= e($title) ?></h1>
+        <span class="product__grade"><?= e($categoryName) ?></span>
+
+        <div class="product__copy">
+          <?php foreach ($product['intro'] ?? [] as $paragraph): ?>
+          <p><?= e($paragraph) ?></p>
           <?php endforeach; ?>
-        <?php endif; ?>
 
-        <?php if ($advantages !== [] || $crops !== []): ?>
+          <?php if ($advantages !== [] || $crops !== []): ?>
           <?php if (($product['advantages_title'] ?? '') !== ''): ?>
-          <p class="product-copy"><strong><?= e($product['advantages_title']) ?></strong></p>
+          <p><strong><?= e($product['advantages_title']) ?></strong></p>
           <?php endif; ?>
 
-          <ul class="product-list">
+          <ul class="bullets">
             <?php foreach ($advantages as $bullet): ?>
             <li><?= e($bullet) ?></li>
             <?php endforeach; ?>
@@ -62,93 +54,74 @@ $related     = Products::related($product, 3);
             <li>Crops: <?= e(implode(', ', $crops)) ?>.</li>
             <?php endif; ?>
           </ul>
-        <?php endif; ?>
+          <?php endif; ?>
 
-        <?php foreach ($product['outro'] ?? [] as $paragraph): ?>
-        <p class="product-copy"><?= e($paragraph) ?></p>
-        <?php endforeach; ?>
+          <?php foreach ($product['outro'] ?? [] as $paragraph): ?>
+          <p><?= e($paragraph) ?></p>
+          <?php endforeach; ?>
+        </div>
       </div>
 
       <?php if (!empty($product['image'])): ?>
-      <div class="col-md-6 col-sm-12 col-xs-6 bmargin">
+      <div class="product__media">
         <img src="<?= e(asset($product['image'])) ?>"
              alt="<?= e($product['image_alt'] ?: $title) ?>"
-             class="img-responsive product-hero"
              width="500" height="500" loading="eager">
       </div>
       <?php endif; ?>
     </div>
-  </div>
-</section>
-<div class="clearfix"></div>
 
-<?php if ($composition !== []): ?>
-<section class="sec-padd">
-  <div class="container">
-    <div class="row no-gutter">
-      <div class="col-md-4 col-sm-6 col-xs-12">
-        <div class="pricetable-top-bg-strip"></div>
-        <div class="pricetable-holder7">
-          <div class="title-box">
-            <h2 class="title font-weight-5 less-mar2">Composition</h2>
-          </div>
-          <ul class="features-list">
-            <?php foreach ($composition as $row): ?>
-            <li><?= e($row['parameter']) ?></li>
-            <?php endforeach; ?>
-          </ul>
-          <div class="clearfix"></div>
-        </div>
-      </div>
-
-      <div class="col-md-4 col-sm-6 col-xs-12">
-        <div class="pricetable-top-bg-strip"></div>
-        <div class="pricetable-holder7">
-          <div class="title-box">
-            <h2 class="title font-weight-5 less-mar2">Guaranteed (% w/w)</h2>
-          </div>
-          <ul class="features-list">
-            <?php foreach ($composition as $row): ?>
-            <li><?= e($row['value']) ?></li>
-            <?php endforeach; ?>
-          </ul>
-          <div class="clearfix"></div>
-        </div>
+    <div class="product-cta">
+      <p>Need technical guidance on <?= e((string) $product['name']) ?>?</p>
+      <div class="product-cta__actions">
+        <a class="btn" href="<?= e(url('contact')) ?>">Send enquiry</a>
+        <?php if ($waDigits !== ''): ?>
+        <a class="btn btn--outline" href="https://wa.me/<?= e($waDigits) ?>?text=<?= e($waText) ?>" target="_blank" rel="noopener">WhatsApp us</a>
+        <?php endif; ?>
       </div>
     </div>
-  </div>
-</section>
-<div class="clearfix"></div>
-<?php endif; ?>
 
-<section class="sec-padding">
-  <div class="container">
-    <div class="row">
-      <div class="col-md-8 col-centered text-center">
-        <h3 class="uppercase section-title text-bold">Need technical guidance on <?= e($product['name']) ?>?</h3>
-        <p>Talk to our agronomy team about dosage, compatibility and the right schedule for your crop.</p>
-        <br>
-        <a class="btn btn-orange-2 btn-xround" href="<?= e(url('contact')) ?>">Send Enquiry</a>
+    <?php if ($composition !== []): ?>
+    <div class="spec">
+      <div class="spec__head">
+        <h2>Composition</h2>
+        <span>Guaranteed (% w/w)</span>
       </div>
+      <table>
+        <caption class="visually-hidden">Composition of <?= e($title) ?></caption>
+        <tbody>
+          <?php foreach ($composition as $row): ?>
+          <tr>
+            <th scope="row"><?= e($row['parameter']) ?></th>
+            <td><?= e($row['value']) ?></td>
+          </tr>
+          <?php endforeach; ?>
+        </tbody>
+      </table>
     </div>
+    <?php endif; ?>
   </div>
 </section>
-<div class="clearfix"></div>
 
 <?php if ($related !== []): ?>
-<section class="sec-padding section-light">
+<section class="section section--surface">
   <div class="container">
-    <div class="row">
-      <div class="col-xs-12 text-center">
-        <h2 class="section-title-1 uppercase">Other products</h2>
-        <div class="title-line-8"></div>
-      </div>
-      <div class="clearfix"></div>
+    <div class="section-head">
+      <span class="eyebrow">Keep browsing</span>
+      <h2>Other products</h2>
+    </div>
+    <div class="card-grid">
       <?php foreach ($related as $item): ?>
       <?php View::partial('product-card', ['product' => $item]); ?>
       <?php endforeach; ?>
     </div>
   </div>
 </section>
-<div class="clearfix"></div>
+<?php endif; ?>
+
+<?php if ($waDigits !== ''): ?>
+<a class="mobile-cta" href="https://wa.me/<?= e($waDigits) ?>?text=<?= e($waText) ?>" target="_blank" rel="noopener">
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-1.7-.1a12 12 0 0 1-6.9-6.1c-.5-.9-.7-1.7-.5-2.4.1-.5.6-1.1 1-1.3.2-.1.5-.1.7 0 .2.1.8 1.3.9 1.5.1.2 0 .4-.1.6l-.5.6c-.1.2-.2.3 0 .6a9 9 0 0 0 3.9 3.3c.3.1.5.1.7-.1l.8-.9c.2-.2.4-.2.6-.1l1.6.8c.2.1.4.2.4.4s0 .8-.1 1z"/></svg>
+  Enquire on WhatsApp
+</a>
 <?php endif; ?>

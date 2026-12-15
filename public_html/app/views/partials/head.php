@@ -1,10 +1,10 @@
 <?php
 /** Everything inside <head>, shared by every page. $seo comes from Seo::. */
-$styles = $styles ?? [];
 ?>
 <meta charset="utf-8">
-<title><?= e($seo['title']) ?></title>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#23A455">
+<title><?= e($seo['title']) ?></title>
 <meta name="description" content="<?= e($seo['description']) ?>">
 <link rel="canonical" href="<?= e($seo['canonical']) ?>">
 
@@ -19,21 +19,13 @@ $styles = $styles ?? [];
 <meta name="twitter:description" content="<?= e($seo['description']) ?>">
 <meta name="twitter:image" content="<?= e($seo['image']) ?>">
 
-<link rel="shortcut icon" href="<?= e(asset('images/logo01.jpg')) ?>">
-<link rel="apple-touch-icon" href="<?= e(asset('images/logo01.jpg')) ?>">
+<link rel="shortcut icon" href="<?= e(asset('images/logo.png')) ?>">
+<link rel="apple-touch-icon" href="<?= e(asset('images/logo.png')) ?>">
 
-<link href="https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700,800|Roboto:300,400,500,700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
 
-<link rel="stylesheet" href="<?= e(asset('js/bootstrap/bootstrap.min.css')) ?>">
-<link rel="stylesheet" href="<?= e(asset('js/mainmenu/menu.css')) ?>">
-<link rel="stylesheet" href="<?= e(asset('css/default.css')) ?>">
-<link rel="stylesheet" href="<?= e(asset('css/shortcodes.css')) ?>">
-<link rel="stylesheet" href="<?= e(asset('css/font-awesome/css/font-awesome.min.css')) ?>">
-<link rel="stylesheet" href="<?= e(asset('css/responsive-leyouts.css')) ?>">
-<link rel="stylesheet" href="<?= e(asset('css/colors/green.css')) ?>">
-<?php foreach ($styles as $sheet): ?>
-<link rel="stylesheet" href="<?= e(asset($sheet)) ?>">
-<?php endforeach; ?>
 <link rel="stylesheet" href="<?= e(asset('css/site.css')) ?>">
 
 <?php foreach ($seo['jsonld'] as $schema): ?>

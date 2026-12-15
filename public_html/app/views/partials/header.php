@@ -10,86 +10,87 @@ if ($path === '') {
     $path = '/';
 }
 
-$active = static function (string $prefix) use ($path): string {
+$active = static function (string $prefix) use ($path): bool {
     if ($prefix === '/') {
-        return $path === '/' ? 'active' : '';
+        return $path === '/';
     }
 
-    return $path === $prefix || str_starts_with($path, $prefix . '/') ? 'active' : '';
+    return $path === $prefix || str_starts_with($path, $prefix . '/');
 };
 
-$phone    = Settings::get('phone');
-$socials  = array_filter([
-    'facebook' => Settings::get('facebook'),
-    'twitter'  => Settings::get('twitter'),
-    'youtube'  => Settings::get('youtube'),
-    'linkedin' => Settings::get('linkedin'),
-]);
+$phone   = Settings::get('phone');
+$email   = Settings::get('email');
+$address = Settings::address();
 ?>
-<div class="topbar fulldark">
-  <div class="container">
-    <div class="topbar-left-items">
-      <div class="margin-top1"></div>
-      <ul class="toplist toppadding pull-left paddtop1">
-        <li class="rightl"><h5 class="droid-serif text-green"><?= e(Settings::get('company_name')) ?></h5></li>
-        <li><h5 class="droid-serif text-green">Contact: <a href="tel:<?= e(Settings::phoneDigits()) ?>"><?= e($phone) ?></a></h5></li>
-      </ul>
-    </div>
+<a class="skip-link" href="#main">Skip to content</a>
 
-    <div class="topbar-middle-logo nobg">
-      <a href="<?= e(url('')) ?>"><img src="<?= e(asset('images/logo01.jpg')) ?>" alt="SMR Agro Nutrients" width="190" height="103"></a>
+<div class="topbar">
+  <div class="container topbar__inner">
+    <span class="topbar__note">Established 2013 &middot; JAGATHI &middot; <?= e($address) ?></span>
+    <div class="topbar__links">
+      <a href="tel:<?= e(Settings::phoneDigits()) ?>">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        <span><?= e($phone) ?></span>
+      </a>
+      <span class="topbar__sep" aria-hidden="true"></span>
+      <a class="topbar__email" href="mailto:<?= e($email) ?>">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+        <span><?= e($email) ?></span>
+      </a>
     </div>
-
-    <?php if ($socials !== []): ?>
-    <div class="topbar-right-items pull-right">
-      <div class="margin-top1"></div>
-      <ul class="toplist toppadding">
-        <?php $last = array_key_last($socials); foreach ($socials as $network => $link): ?>
-        <li class="<?= $network === $last ? 'last' : '' ?>"><a href="<?= e($link) ?>" target="_blank" rel="noopener" aria-label="<?= e(ucfirst($network)) ?>"><i class="fa fa-<?= e($network) ?>"></i></a></li>
-        <?php endforeach; ?>
-      </ul>
-    </div>
-    <?php endif; ?>
   </div>
 </div>
-<div class="clearfix"></div>
 
-<div id="header">
-  <div class="container">
-    <div class="navbar navbar-default yamm">
-      <div class="navbar-header">
-        <button type="button" data-toggle="collapse" data-target="#navbar-collapse-grid" class="navbar-toggle" aria-label="Menu">
-          <span class="icon-bar"></span><span class="icon-bar"></span><span class="icon-bar"></span>
-        </button>
-      </div>
-      <nav id="navbar-collapse-grid" class="navbar-collapse collapse">
-        <ul class="nav navbar-nav">
-          <li><a href="<?= e(url('')) ?>" class="<?= $active('/') ?>">Home</a></li>
-          <li><a href="<?= e(url('about')) ?>" class="<?= $active('/about') ?>">About Us</a></li>
+<header class="site-header" id="site-header">
+  <div class="container header__inner">
+    <a class="brand" href="<?= e(url('')) ?>">
+      <img src="<?= e(asset('images/logo.png')) ?>" alt="SMR Agro Nutrients" width="190" height="103">
+    </a>
 
-          <li class="dropdown">
-            <a href="<?= e(url('products')) ?>" class="<?= $active('/products') ?>">Products <i class="fa fa-angle-down"></i></a>
-            <ul class="dropdown-menu" role="menu">
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <ul class="nav__list">
+        <li><a class="nav__link <?= $active('/') ? 'is-active' : '' ?>" href="<?= e(url('')) ?>">Home</a></li>
+        <li><a class="nav__link <?= $active('/about') ? 'is-active' : '' ?>" href="<?= e(url('about')) ?>">About Us</a></li>
+
+        <li>
+          <details class="nav-drop <?= $active('/products') ? 'is-active' : '' ?>">
+            <summary class="<?= $active('/products') ? 'is-active' : '' ?>">
+              Products
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </summary>
+            <div class="nav-drop__panel">
+              <a href="<?= e(url('products')) ?>">All products</a>
               <?php foreach (Categories::all() as $category): ?>
               <?php if (Products::countIn((string) $category['slug']) === 0) { continue; } ?>
-              <li><a href="<?= e(url('products?category=' . $category['slug'])) ?>"><?= e($category['name']) ?></a></li>
+              <a href="<?= e(url('products?category=' . $category['slug'])) ?>"><?= e($category['name']) ?></a>
               <?php endforeach; ?>
-            </ul>
-          </li>
+            </div>
+          </details>
+        </li>
 
-          <li class="dropdown">
-            <a href="<?= e(url('gallery')) ?>" class="<?= $active('/gallery') ?>">Gallery <i class="fa fa-angle-down"></i></a>
-            <ul class="dropdown-menu three" role="menu">
-              <li><a href="<?= e(url('gallery')) ?>">IMAGE GALLERY</a></li>
-              <li><a href="<?= e(url('gallery/events')) ?>">EVENT GALLERY</a></li>
-            </ul>
-          </li>
+        <li>
+          <details class="nav-drop <?= $active('/gallery') ? 'is-active' : '' ?>">
+            <summary class="<?= $active('/gallery') ? 'is-active' : '' ?>">
+              Gallery
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </summary>
+            <div class="nav-drop__panel">
+              <a href="<?= e(url('gallery')) ?>">Image Gallery</a>
+              <a href="<?= e(url('gallery/events')) ?>">Event Gallery</a>
+            </div>
+          </details>
+        </li>
 
-          <li><a href="<?= e(url('contact')) ?>" class="<?= $active('/contact') ?>">Contact Us</a></li>
-        </ul>
-        <a class="btn btn-orange-2 btn-xround pull-right top-margin" href="<?= e(url('contact')) ?>">SEND ENQUIRY</a>
-      </nav>
+        <li><a class="nav__link <?= $active('/contact') ? 'is-active' : '' ?>" href="<?= e(url('contact')) ?>">Contact Us</a></li>
+      </ul>
+    </nav>
+
+    <div class="header__actions">
+      <a class="btn btn--sm btn--enquire" href="<?= e(url('contact')) ?>">Send enquiry</a>
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <svg class="icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
     </div>
   </div>
-</div>
-<div class="clearfix"></div>
+</header>

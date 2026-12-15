@@ -65,6 +65,7 @@ $val     = static fn(string $k, string $d = ''): string => (string) ($editing[$k
 </div>
 <?php endif; ?>
 
+<div class="table-wrap">
 <table class="grid">
   <thead>
     <tr>
@@ -95,3 +96,4 @@ $val     = static fn(string $k, string $d = ''): string => (string) ($editing[$k
     <?php endforeach; ?>
   </tbody>
 </table>
+</div>
