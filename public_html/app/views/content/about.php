@@ -7,7 +7,7 @@
 <section class="about-hero">
   <img class="about-hero__media" src="<?= e(asset('images/header-img1.webp')) ?>" alt="" loading="eager">
   <div class="container">
-    <h1>We Are SMR</h1>
+    <h1>We Are <span style="color: var(--green-600);">SMR</span></h1>
     <p>Agro Nutrients</p>
   </div>
 </section>
@@ -27,7 +27,7 @@
 
     <div class="about-split">
       <div class="about-copy">
-        <h2>About SMR Agro Nutrients Pvt Ltd</h2>
+        <h2>About <span style="color: var(--green-600);">SMR</span> Agro Nutrients Pvt Ltd</h2>
         <p>SMR Agro Nutrients Pvt Ltd is established in the year 2013, with the brand name of &ldquo;JAGATHI&rdquo; by well competent and proficient members from the Agriculture and Horticulture background.</p>
         <p>The main motto of the company is to guide the Farmers in nutrition management by giving proper crop and nutrition schedules. Our vision is to become the best quality nutrients &amp; solutions provider to the farming community.</p>
       </div>

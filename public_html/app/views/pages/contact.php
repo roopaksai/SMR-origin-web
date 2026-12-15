@@ -32,7 +32,7 @@ $waDigits = Settings::phoneDigits('whatsapp');
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
       <span aria-current="page">Contact Us</span>
     </nav>
-    <h1>Contact SMR</h1>
+    <h1>Contact <span style="color: var(--green-600);">SMR</span></h1>
     <p>Product enquiries, dealership and technical support from our office in Waddepalli, Telangana.</p>
   </div>
 </section>

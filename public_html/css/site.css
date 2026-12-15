@@ -200,13 +200,13 @@ ul { margin: 0 0 1em; padding-left: 1.15em; }
 
 .btn--download {
     background: transparent;
-    border-color: var(--green);
-    color: var(--green);
+    border-color: var(--yellow);
+    color: var(--yellow);
 }
 .btn--download:hover {
-    background: var(--green);
-    color: #fff;
-    border-color: var(--green);
+    background: var(--yellow);
+    color: var(--ink);
+    border-color: var(--yellow);
 }
 
 .btn--sm { min-height: 38px; padding: 8px 16px; font-size: 13px; }
@@ -326,6 +326,28 @@ ul { margin: 0 0 1em; padding-left: 1.15em; }
 
 .header__actions { display: flex; align-items: center; gap: 10px; flex: none; }
 
+/* Header action buttons - yellow variant */
+.header__actions .btn {
+    background: var(--yellow);
+    border-color: var(--yellow);
+    color: var(--ink);
+}
+.header__actions .btn:hover {
+    background: var(--yellow);
+    border-color: var(--yellow);
+    color: var(--ink);
+    filter: brightness(1.1);
+}
+.header__actions .btn--outline {
+    background: transparent;
+    border-color: var(--yellow);
+    color: var(--yellow);
+}
+.header__actions .btn--outline:hover {
+    background: var(--yellow);
+    color: var(--ink);
+}
+
 .nav-toggle {
     display: none;
     align-items: center;
@@ -406,7 +428,7 @@ ul { margin: 0 0 1em; padding-left: 1.15em; }
     font-size: clamp(2.1rem, 1.5rem + 2.6vw, 3.4rem);
     margin-bottom: 18px;
 }
-.hero h1 em { font-style: normal; color: #9BE7B8; }
+.hero h1 em { font-style: normal; color: var(--yellow); }
 .hero p {
     max-width: 540px;
     margin-bottom: 30px;
