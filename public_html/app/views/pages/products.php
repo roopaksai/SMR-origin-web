@@ -68,6 +68,28 @@ $count      = count($products);
   </div>
 </section>
 
+<?php if ($activeCategory !== null): ?>
+<?php $faqs = Seo::categoryFaqs($activeCategory); ?>
+<section class="section section--tight">
+  <div class="container">
+    <div class="category-info">
+      <h2>About <?= e($activeName) ?></h2>
+      <p><?= e($faqs[0][1]) ?></p>
+    </div>
+
+    <div class="product-faq" aria-labelledby="category-faq-title">
+      <h2 id="category-faq-title">Frequently asked questions</h2>
+      <?php foreach ($faqs as [$question, $answer]): ?>
+      <div class="faq-item">
+        <h3><?= e($question) ?></h3>
+        <p><?= e($answer) ?></p>
+      </div>
+      <?php endforeach; ?>
+    </div>
+  </div>
+</section>
+<?php endif; ?>
+
 <section class="cta-band">
   <img class="cta-band__media" src="<?= e(asset('images/slide2.webp')) ?>" alt="" loading="lazy">
   <div class="container">

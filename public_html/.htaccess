@@ -30,6 +30,9 @@ DirectoryIndex index.php index.html
     RewriteRule ^about/?$                   about.php              [L,QSA]
     RewriteRule ^contact/?$                 contact.php            [L,QSA]
     RewriteRule ^sitemap\.xml$              sitemap.php            [L]
+    RewriteRule ^catalog\.json$             catalog.php            [L]
+    RewriteRule ^llms\.txt$                 llms.php               [L]
+    RewriteRule ^llms-full\.txt$            llms-full.php          [L]
 </IfModule>
 
 # --- Legacy URLs: permanent redirects so existing rankings survive -----------

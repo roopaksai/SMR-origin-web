@@ -6,7 +6,12 @@
 <meta name="theme-color" content="#23A455">
 <title><?= e($seo['title']) ?></title>
 <meta name="description" content="<?= e($seo['description']) ?>">
+<?php if (!empty($seo['keywords'])): ?>
+<meta name="keywords" content="<?= e($seo['keywords']) ?>">
+<?php endif; ?>
 <link rel="canonical" href="<?= e($seo['canonical']) ?>">
+<link rel="alternate" type="application/json" href="<?= e(url('catalog.json')) ?>" title="SMR product catalog (JSON)">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
 
 <meta property="og:type" content="<?= e($seo['type']) ?>">
 <meta property="og:site_name" content="SMR Agro Nutrients">

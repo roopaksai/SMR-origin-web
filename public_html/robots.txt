@@ -1,7 +1,33 @@
+# Default: the whole public site may be crawled.
 User-agent: *
 Allow: /
 Disallow: /app/
 Disallow: /admin/
 Disallow: /data/
+
+# AI answer engines and assistants.
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Bingbot
+Allow: /
 
 Sitemap: https://www.smragronutrients.com/sitemap.xml

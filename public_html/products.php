@@ -13,9 +13,9 @@ if ($category !== null && Categories::find($category) === null) {
 }
 
 View::render('products', [
-    'seo'            => Seo::forPage('products', $category === null
-        ? null
-        : Categories::name($category) . ' | SMR Agro Nutrients'),
+    'seo'            => $category === null
+        ? Seo::forPage('products')
+        : Seo::forCategory($category),
     'products'       => Products::published($category),
     'activeCategory' => $category,
 ]);

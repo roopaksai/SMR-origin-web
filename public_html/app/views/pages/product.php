@@ -93,11 +93,25 @@ if ($labelImage !== '') {
           <a href="<?= e(url('products?q=' . rawurlencode((string) $product['name']) . '#product-search')) ?>" style="color:var(--green-700);font-weight:600;text-decoration:underline;">Search similar products</a>
         </p>
 
-        <div class="product-detail__meta">
-          <span><strong>Category:</strong> <?= e($categoryName) ?></span>
-        </div>
+        <dl class="product-facts">
+          <div><dt>Product</dt><dd><?= e($title) ?></dd></div>
+          <div><dt>Chemical composition</dt><dd><?= e($chemicalName !== '' ? $chemicalName : 'Not published') ?></dd></div>
+          <div><dt>Product type</dt><dd><?= e($categoryName) ?></dd></div>
+          <div><dt>Brand</dt><dd>JAGATHI</dd></div>
+        </dl>
       </div>
     </div>
+
+    <?php $faqs = Seo::productFaqs($product); ?>
+    <section class="product-faq" aria-labelledby="product-faq-title">
+      <h2 id="product-faq-title">Frequently asked questions</h2>
+      <?php foreach ($faqs as [$question, $answer]): ?>
+      <div class="faq-item">
+        <h3><?= e($question) ?></h3>
+        <p><?= e($answer) ?></p>
+      </div>
+      <?php endforeach; ?>
+    </section>
 
     <?php if ($description !== ''): ?>
     <div class="product__copy" style="margin-top:32px; max-width: 900px;">

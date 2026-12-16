@@ -19,6 +19,8 @@ $pages = [
     ['gallery',         null],
     ['gallery/events',  null],
     ['contact',         null],
+    ['llms.txt',        null],
+    ['catalog.json',    null],
 ];
 
 echo '<?xml version="1.0" encoding="UTF-8"?>' . "\n";
@@ -36,6 +38,14 @@ $line = static function (string $path, ?string $lastmod, string $priority) use (
 
 foreach ($pages as $i => [$path]) {
     $line($path, null, $i === 0 ? '1.0' : '0.8');
+}
+
+// Category pages: /products?category=insecticides, etc.
+foreach (Categories::all() as $category) {
+    if (Products::countIn((string) $category['slug']) === 0) {
+        continue;
+    }
+    $line('products?category=' . $category['slug'], null, '0.6');
 }
 
 foreach (Products::published() as $product) {
