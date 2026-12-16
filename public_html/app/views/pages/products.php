@@ -31,6 +31,12 @@ $count      = count($products);
 <section class="section">
   <div class="container">
     <div class="filters">
+      <div class="search" id="product-search-wrap">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <label class="visually-hidden" for="product-search">Search products</label>
+        <input type="search" id="product-search" placeholder="Search by product name, chemical name, or category" autocomplete="off">
+      </div>
+
       <ul class="chips">
         <li><a class="chip <?= $activeCategory === null ? 'is-current' : '' ?>" href="<?= e($link(null)) ?>">All products</a></li>
         <?php foreach ($categories as $category): ?>
@@ -38,12 +44,6 @@ $count      = count($products);
         <li><a class="chip <?= $activeCategory === $category['slug'] ? 'is-current' : '' ?>" href="<?= e($link((string) $category['slug'])) ?>"><?= e($category['name']) ?></a></li>
         <?php endforeach; ?>
       </ul>
-
-      <div class="search">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-        <label class="visually-hidden" for="product-search">Search products</label>
-        <input type="search" id="product-search" placeholder="Search by name or grade" autocomplete="off">
-      </div>
     </div>
 
     <?php if ($products === []): ?>

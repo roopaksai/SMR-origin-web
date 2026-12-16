@@ -18,7 +18,7 @@ $published = count(array_filter($products, static fn(array $p): bool => ($p['sta
 <div class="toolbar">
   <div class="search-field">
     <label class="visually-hidden" for="admin-search">Search products</label>
-    <input type="search" id="admin-search" placeholder="Search name, grade or URL" autocomplete="off">
+    <input type="search" id="admin-search" placeholder="Search name, chemical or URL" autocomplete="off">
   </div>
   <select id="admin-status" aria-label="Filter by status">
     <option value="">All statuses</option>
@@ -43,7 +43,7 @@ $published = count(array_filter($products, static fn(array $p): bool => ($p['sta
     </thead>
     <tbody>
       <?php foreach ($products as $product): ?>
-      <tr data-name="<?= e(strtolower($product['name'] . ' ' . ($product['subtitle'] ?? '') . ' ' . $product['slug'])) ?>"
+      <tr data-name="<?= e(strtolower($product['name'] . ' ' . ($product['chemical_name'] ?? '') . ' ' . $product['slug'])) ?>"
           data-status="<?= e($product['status'] ?? 'draft') ?>">
         <td class="col-image">
           <?php if (!empty($product['image'])): ?>
@@ -52,8 +52,8 @@ $published = count(array_filter($products, static fn(array $p): bool => ($p['sta
         </td>
         <td>
           <strong><?= e($product['name']) ?></strong>
-          <?php if (($product['subtitle'] ?? '') !== ''): ?>
-          <div class="muted"><?= e($product['subtitle']) ?></div>
+          <?php if (($product['chemical_name'] ?? '') !== ''): ?>
+          <div class="muted"><?= e($product['chemical_name']) ?></div>
           <?php endif; ?>
           <div class="muted">/products/<?= e($product['slug']) ?></div>
         </td>
@@ -70,7 +70,7 @@ $published = count(array_filter($products, static fn(array $p): bool => ($p['sta
           <?php if (($product['status'] ?? '') === 'published'): ?>
           <a class="btn btn-secondary btn-small" href="<?= e(url('products/' . $product['slug'])) ?>" target="_blank" rel="noopener">View</a>
           <?php endif; ?>
-          <form method="post" action="<?= e(url('admin/product.php')) ?>" class="inline-form" onsubmit="return confirm('Delete <?= e(addslashes((string) $product['name'])) ?>? This cannot be undone.');">
+          <form method="post" action="<?= e(url('admin/product.php')) ?>" class="inline-form" onsubmit="return confirm('Delete this product? This cannot be undone.');">
             <?= Csrf::field() ?>
             <input type="hidden" name="delete" value="<?= e($product['slug']) ?>">
             <button type="submit" class="btn btn-danger btn-small">Delete</button>

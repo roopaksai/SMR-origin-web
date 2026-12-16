@@ -127,15 +127,21 @@ final class Products
             return $errors;
         }
 
-        $rows    = self::all();
-        $now     = date('Y-m-d');
-        $created = $input['created'] ?? null;
-        $index   = null;
+        $rows       = self::all();
+        $now        = date('Y-m-d');
+        $created    = $input['created'] ?? null;
+        $index      = null;
+        $compositionInput = $input['composition'] ?? null;
 
         foreach ($rows as $i => $existing) {
             if (($existing['slug'] ?? '') === ($input['original_slug'] ?? $slug)) {
                 $index   = $i;
                 $created ??= $existing['created'] ?? $now;
+                // The simplified form has no composition editor. Keep whatever
+                // the record already has unless composition was explicitly sent.
+                if ($compositionInput === null) {
+                    $compositionInput = $existing['composition'] ?? [];
+                }
                 break;
             }
         }
@@ -153,7 +159,7 @@ final class Products
             'leaflet'       => trim((string) ($input['leaflet'] ?? '')),
             'image_alt'     => trim((string) ($input['image_alt'] ?? '')),
             'description'   => trim((string) ($input['description'] ?? '')),
-            'composition'   => self::pairs($input['composition'] ?? []),
+            'composition'   => self::pairs($compositionInput ?? []),
             'seo'           => [
                 'title'       => trim((string) ($input['seo']['title'] ?? '')),
                 'description' => trim((string) ($input['seo']['description'] ?? '')),

@@ -40,6 +40,10 @@ if ($labelImage !== '') {
       <span aria-current="page"><?= e((string) $product['name']) ?></span>
     </nav>
 
+    <div style="margin: 0 0 18px;">
+      <a class="chip" href="<?= e(url('products')) ?>">&#8592; Back to products</a>
+    </div>
+
     <div class="product-detail">
       <div class="product-detail__media">
         <?php if ($mainImage !== ''): ?>
@@ -84,6 +88,10 @@ if ($labelImage !== '') {
           <a class="btn btn--outline" href="https://wa.me/<?= e($waDigits) ?>?text=<?= e($waText) ?>" target="_blank" rel="noopener">WhatsApp us</a>
           <?php endif; ?>
         </div>
+
+        <p style="margin:16px 0 0;">
+          <a href="<?= e(url('products?q=' . rawurlencode((string) $product['name']) . '#product-search')) ?>" style="color:var(--green-700);font-weight:600;text-decoration:underline;">Search similar products</a>
+        </p>
 
         <div class="product-detail__meta">
           <span><strong>Category:</strong> <?= e($categoryName) ?></span>

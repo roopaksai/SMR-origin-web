@@ -1,22 +1,19 @@
 <?php
 /**
+ * Simplified product form: only the fields the site actually uses.
+ *
  * @var array $product
  * @var array $errors
  * @var array $categories
  * @var bool  $isNew
  */
-$isNew    = $isNew ?? true;
-$errors   = $errors ?? [];
-$action   = url('admin/product.php');
-$value    = static fn(string $key, string $default = ''): string => (string) ($product[$key] ?? $default);
-$error    = static fn(string $key): string => isset($errors[$key])
+$isNew  = $isNew ?? true;
+$errors = $errors ?? [];
+$action = url('admin/product.php');
+$value  = static fn(string $key, string $default = ''): string => (string) ($product[$key] ?? $default);
+$error  = static fn(string $key): string => isset($errors[$key])
     ? '<div class="field-error">' . e($errors[$key]) . '</div>' : '';
-$isErr    = static fn(string $key): string => isset($errors[$key]) ? ' has-error' : '';
-$intro    = implode("\n\n", $product['intro'] ?? []);
-$outro    = implode("\n\n", $product['outro'] ?? []);
-$advantages = implode("\n", $product['advantages'] ?? []);
-$crops    = implode(', ', $product['crops'] ?? []);
-$composition = $product['composition'] ?? [];
+$isErr  = static fn(string $key): string => isset($errors[$key]) ? ' has-error' : '';
 ?>
 <h1><?= $isNew ? 'Add product' : 'Edit ' . e($value('name')) ?>
   <?php if (!$isNew): ?>
@@ -31,14 +28,16 @@ $composition = $product['composition'] ?? [];
   <?php endif; ?>
 </p>
 
-<form method="post" action="<?= $action ?>" enctype="multipart/form-data">
+<form method="post" action="<?= e($action) ?>" enctype="multipart/form-data">
   <?= Csrf::field() ?>
   <input type="hidden" name="original_slug" value="<?= e($value('slug')) ?>">
-  <input type="hidden" name="current_image" value="<?= e($value('image')) ?>">
   <input type="hidden" name="created" value="<?= e($value('created')) ?>">
+  <input type="hidden" name="current_image" value="<?= e($value('image')) ?>">
+  <input type="hidden" name="current_label_image" value="<?= e($value('label_image')) ?>">
+  <input type="hidden" name="current_leaflet" value="<?= e($value('leaflet')) ?>">
 
   <div class="card">
-    <h2 style="margin-top:0">Basics</h2>
+    <h2 style="margin-top:0">Product details</h2>
 
     <div class="row-2">
       <div class="<?= trim($isErr('name')) ?>">
@@ -47,8 +46,8 @@ $composition = $product['composition'] ?? [];
         <?= $error('name') ?>
       </div>
       <div>
-        <label for="subtitle">Grade / subtitle <span class="hint">shown in brackets after the name</span></label>
-        <input type="text" id="subtitle" name="subtitle" value="<?= e($value('subtitle')) ?>" placeholder="POTASSIUM NITRATE N-P-K 13-00-45">
+        <label for="chemical_name">Chemical composition</label>
+        <input type="text" id="chemical_name" name="chemical_name" value="<?= e($value('chemical_name')) ?>" placeholder="e.g. Acetamiprid 20% S.P">
       </div>
     </div>
 
@@ -59,9 +58,9 @@ $composition = $product['composition'] ?? [];
         <?= $error('slug') ?>
       </div>
       <div class="<?= trim($isErr('category')) ?>">
-        <label for="category">Category *</label>
+        <label for="category">Type / category *</label>
         <select id="category" name="category" required>
-          <option value="">Choose…</option>
+          <option value="">Choose&hellip;</option>
           <?php foreach ($categories as $slug => $label): ?>
           <option value="<?= e($slug) ?>" <?= $value('category') === $slug ? 'selected' : '' ?>><?= e($label) ?></option>
           <?php endforeach; ?>
@@ -78,8 +77,8 @@ $composition = $product['composition'] ?? [];
       <div>
         <label for="status">Status</label>
         <select id="status" name="status">
-          <option value="draft"     <?= $value('status', 'draft') === 'draft' ? 'selected' : '' ?>>Draft — hidden from the website</option>
-          <option value="published" <?= $value('status') === 'published' ? 'selected' : '' ?>>Published — live</option>
+          <option value="draft"     <?= $value('status', 'draft') === 'draft' ? 'selected' : '' ?>>Draft &mdash; hidden from the website</option>
+          <option value="published" <?= $value('status') === 'published' ? 'selected' : '' ?>>Published &mdash; live</option>
         </select>
       </div>
       <div>
@@ -93,54 +92,46 @@ $composition = $product['composition'] ?? [];
   </div>
 
   <div class="card">
-    <h2 style="margin-top:0">Page content</h2>
-
-    <label for="intro">Intro paragraphs <span class="hint">one paragraph per block, blank line between</span></label>
-    <textarea id="intro" name="intro" rows="6"><?= e($intro) ?></textarea>
-
-    <label for="advantages_title">Advantages heading</label>
-    <input type="text" id="advantages_title" name="advantages_title" value="<?= e($value('advantages_title')) ?>" placeholder="Advantages of Jagathi - Emerald Potassium Nitrate (KNO3) 13-0-45 :">
-
-    <label for="advantages">Bullet points <span class="hint">one per line</span></label>
-    <textarea id="advantages" name="advantages" rows="6"><?= e($advantages) ?></textarea>
-
-    <label for="crops">Crops <span class="hint">comma separated, appears as the last bullet</span></label>
-    <input type="text" id="crops" name="crops" value="<?= e($crops) ?>" placeholder="Fruit trees, Vegetables, Cash crops">
-
-    <label for="outro">Closing paragraphs <span class="hint">optional</span></label>
-    <textarea id="outro" name="outro" rows="3"><?= e($outro) ?></textarea>
+    <h2 style="margin-top:0">Description <span class="hint">optional</span></h2>
+    <label for="description">Product description</label>
+    <textarea id="description" name="description" rows="6" placeholder="Short overview of the product. Leave blank if you do not have one."><?= e($value('description')) ?></textarea>
   </div>
 
   <div class="card">
-    <h2 style="margin-top:0">Composition</h2>
-    <p class="muted">Leave empty to hide the composition block on the page.</p>
+    <h2 style="margin-top:0">Product images</h2>
+    <p class="muted">The main image is shown first. The label image appears as a small thumbnail and can be clicked to view it enlarged.</p>
 
-    <div id="composition">
-      <?php foreach ($composition as $row): ?>
-      <div class="comp-row">
-        <input type="text" name="parameter[]" value="<?= e($row['parameter']) ?>" placeholder="Nitrate Nitrogen (as NO3)">
-        <input type="text" name="value[]" value="<?= e($row['value']) ?>" placeholder="13 % min">
-        <button type="button" class="comp-remove" aria-label="Remove row">&times;</button>
+    <div class="row-2">
+      <div>
+        <label for="image">Main product image</label>
+        <?php if ($value('image') !== ''): ?>
+        <div><img class="thumb-preview" src="<?= e(asset($value('image'))) ?>" alt=""></div>
+        <?php endif; ?>
+        <input type="file" id="image" name="image" accept="image/jpeg,image/png,image/webp,image/gif">
+        <?= $error('image') ?>
       </div>
-      <?php endforeach; ?>
+      <div>
+        <label for="label_image">Label image <span class="hint">optional</span></label>
+        <?php if ($value('label_image') !== ''): ?>
+        <div><img class="thumb-preview" src="<?= e(asset($value('label_image'))) ?>" alt=""></div>
+        <?php endif; ?>
+        <input type="file" id="label_image" name="label_image" accept="image/jpeg,image/png,image/webp,image/gif">
+        <?= $error('label_image') ?>
+      </div>
     </div>
 
-    <button type="button" class="btn btn-secondary btn-small" id="add-comp">+ Add row</button>
+    <label for="image_alt">Image description <span class="hint">for screen readers and Google</span></label>
+    <input type="text" id="image_alt" name="image_alt" value="<?= e($value('image_alt')) ?>" placeholder="Product name and pack">
   </div>
 
   <div class="card">
-    <h2 style="margin-top:0">Image</h2>
-
-    <?php if ($value('image') !== ''): ?>
-    <img class="thumb-preview" src="<?= e(asset($value('image'))) ?>" alt="">
+    <h2 style="margin-top:0">Leaflet <span class="hint">optional</span></h2>
+    <p class="muted">Upload a PDF. A &ldquo;View leaflet&rdquo; button is shown on the product page only when a leaflet exists.</p>
+    <?php if ($value('leaflet') !== ''): ?>
+    <p><a href="<?= e(asset($value('leaflet'))) ?>" target="_blank" rel="noopener">Current leaflet &#8599;</a></p>
     <?php endif; ?>
-
-    <label for="image">Upload a new pack photo <span class="hint">JPG or PNG, up to 8 MB. Resized and converted automatically.</span></label>
-    <input type="file" id="image" name="image" accept="image/jpeg,image/png,image/webp">
-    <?= $error('image') ?>
-
-    <label for="image_alt">Image description <span class="hint">describes the photo for screen readers and Google</span></label>
-    <input type="text" id="image_alt" name="image_alt" value="<?= e($value('image_alt')) ?>" placeholder="EMERALD Potassium Nitrate 13-00-45 pack">
+    <input type="file" id="leaflet" name="leaflet" accept="application/pdf">
+    <?= $error('leaflet') ?>
   </div>
 
   <div class="card">
@@ -159,25 +150,3 @@ $composition = $product['composition'] ?? [];
     <a class="btn btn-secondary" href="<?= e(url('admin/')) ?>">Cancel</a>
   </div>
 </form>
-
-<script>
-(function () {
-    var box = document.getElementById('composition');
-    var add = document.getElementById('add-comp');
-
-    add.addEventListener('click', function () {
-        var row = document.createElement('div');
-        row.className = 'comp-row';
-        row.innerHTML = '<input type="text" name="parameter[]" placeholder="Parameter">' +
-                        '<input type="text" name="value[]" placeholder="Value">' +
-                        '<button type="button" class="comp-remove" aria-label="Remove row">&times;</button>';
-        box.appendChild(row);
-    });
-
-    box.addEventListener('click', function (event) {
-        if (event.target.classList.contains('comp-remove')) {
-            event.target.closest('.comp-row').remove();
-        }
-    });
-})();
-</script>

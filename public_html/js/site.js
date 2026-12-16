@@ -156,6 +156,18 @@
                 filter();
             });
         }
+
+        var params = new URLSearchParams(window.location.search || '');
+        var q = params.get('q');
+        if (q) {
+            search.value = q;
+            filter();
+        }
+        if (window.location.hash === '#product-search') {
+            search.focus();
+        }
+    } else if (search && !grid) {
+        // no grid on this page; ignore
     }
 
     /* --- Gallery lightbox ------------------------------------------------- */
