@@ -8,17 +8,25 @@
 $categoryName = Categories::name((string) $product['category']);
 $title        = (string) $product['name'];
 $chemicalName = trim((string) ($product['chemical_name'] ?? $product['subtitle'] ?? ''));
-if ($chemicalName !== '') {
-    $title .= ' (' . $chemicalName . ')';
-}
+$fullTitle    = $chemicalName !== '' ? ($title . ' (' . $chemicalName . ')') : $title;
 
 $composition = $product['composition'] ?? [];
 $description = trim((string) ($product['description'] ?? ''));
 $labelImage  = trim((string) ($product['label_image'] ?? ''));
+$leaflet     = trim((string) ($product['leaflet'] ?? ''));
+$mainImage   = trim((string) ($product['image'] ?? ''));
 $related     = Products::related($product, 3);
 
 $waDigits = Settings::phoneDigits('whatsapp');
-$waText   = rawurlencode('Hello SMR Agro Nutrients, I would like to know more about ' . $title . '.');
+$waText   = rawurlencode('Hello SMR Agro Nutrients, I would like to know more about ' . $fullTitle . '.');
+
+$thumbs = [];
+if ($mainImage !== '') {
+    $thumbs[] = ['src' => $mainImage, 'alt' => $product['image_alt'] ?: $fullTitle, 'label' => 'Product'];
+}
+if ($labelImage !== '') {
+    $thumbs[] = ['src' => $labelImage, 'alt' => $title . ' label', 'label' => 'Label'];
+}
 ?>
 <section class="section section--tight">
   <div class="container">
@@ -32,72 +40,75 @@ $waText   = rawurlencode('Hello SMR Agro Nutrients, I would like to know more ab
       <span aria-current="page"><?= e((string) $product['name']) ?></span>
     </nav>
 
-    <div class="product">
-      <div class="product__body">
-        <h1 class="product__title"><?= e($title) ?></h1>
-        <span class="product__grade"><?= e($categoryName) ?></span>
-
-        <div class="product__copy">
-          <?php if ($description !== ''): ?>
-            <?php foreach (preg_split('/\R\s*\R/', $description) ?: [] as $block): ?>
-              <?php $block = trim((string) $block); if ($block === '') { continue; } ?>
-              <?php $lines = array_values(array_filter(array_map('trim', preg_split('/\R/', $block) ?: []), static fn(string $l): bool => $l !== '')); ?>
-              <?php $isList = $lines !== [] && array_reduce($lines, static fn(bool $carry, string $l): bool => $carry && str_starts_with($l, '- '), true); ?>
-              <?php if ($isList): ?>
-                <ul class="bullets">
-                  <?php foreach ($lines as $line): ?>
-                  <li><?= e(preg_replace('/^- /', '', $line) ?? $line) ?></li>
-                  <?php endforeach; ?>
-                </ul>
-              <?php else: ?>
-                <p><?= nl2br(e($block), false) ?></p>
-              <?php endif; ?>
-            <?php endforeach; ?>
-          <?php else: ?>
-            <?php foreach ($product['intro'] ?? [] as $paragraph): ?>
-            <p><?= e($paragraph) ?></p>
-            <?php endforeach; ?>
-
-            <?php $advantages = $product['advantages'] ?? []; $crops = $product['crops'] ?? []; ?>
-            <?php if ($advantages !== [] || $crops !== []): ?>
-            <?php if (($product['advantages_title'] ?? '') !== ''): ?>
-            <p><strong><?= e($product['advantages_title']) ?></strong></p>
-            <?php endif; ?>
-            <ul class="bullets">
-              <?php foreach ($advantages as $bullet): ?>
-              <li><?= e($bullet) ?></li>
-              <?php endforeach; ?>
-              <?php if ($crops !== []): ?>
-              <li>Crops: <?= e(implode(', ', $crops)) ?>.</li>
-              <?php endif; ?>
-            </ul>
-            <?php endif; ?>
-
-            <?php foreach ($product['outro'] ?? [] as $paragraph): ?>
-            <p><?= e($paragraph) ?></p>
-            <?php endforeach; ?>
-          <?php endif; ?>
-        </div>
-      </div>
-
-      <?php if (!empty($product['image'])): ?>
-      <div class="product__media">
-        <img src="<?= e(asset($product['image'])) ?>"
-             alt="<?= e($product['image_alt'] ?: $title) ?>"
-             width="500" height="500" loading="eager">
-      </div>
-      <?php endif; ?>
-    </div>
-
-    <div class="product-cta">
-      <p>Need technical guidance on <?= e((string) $product['name']) ?>?</p>
-      <div class="product-cta__actions">
-        <a class="btn" href="<?= e(url('contact')) ?>">Send enquiry</a>
-        <?php if ($waDigits !== ''): ?>
-        <a class="btn btn--outline" href="https://wa.me/<?= e($waDigits) ?>?text=<?= e($waText) ?>" target="_blank" rel="noopener">WhatsApp us</a>
+    <div class="product-detail">
+      <div class="product-detail__media">
+        <?php if ($mainImage !== ''): ?>
+        <img id="product-main-image"
+             src="<?= e(asset($mainImage)) ?>"
+             data-default-src="<?= e(asset($mainImage)) ?>"
+             data-default-alt="<?= e($product['image_alt'] ?: $fullTitle) ?>"
+             alt="<?= e($product['image_alt'] ?: $fullTitle) ?>"
+             width="700" height="700" loading="eager">
         <?php endif; ?>
       </div>
+
+      <div class="product-detail__info">
+        <span class="eyebrow"><?= e($categoryName) ?></span>
+        <h1 class="product-detail__name"><?= e($title) ?></h1>
+        <?php if ($chemicalName !== ''): ?>
+        <p class="product-detail__chem"><?= e($chemicalName) ?></p>
+        <?php endif; ?>
+
+        <?php if (count($thumbs) > 1): ?>
+        <p class="product-detail__label">Product images</p>
+        <div class="product-detail__thumbs" aria-label="Product images">
+          <?php foreach ($thumbs as $i => $thumb): ?>
+          <button type="button"
+                  class="product-detail__thumb <?= $i === 0 ? 'is-active' : '' ?>"
+                  data-image="<?= e(asset($thumb['src'])) ?>"
+                  data-alt="<?= e($thumb['alt']) ?>"
+                  aria-label="Show <?= e($thumb['label']) ?> image"
+                  aria-pressed="<?= $i === 0 ? 'true' : 'false' ?>">
+            <img src="<?= e(asset($thumb['src'])) ?>" alt="" width="88" height="88" loading="lazy">
+          </button>
+          <?php endforeach; ?>
+        </div>
+        <?php endif; ?>
+
+        <div class="product-detail__actions">
+          <?php if ($leaflet !== ''): ?>
+          <a class="btn" href="<?= e(asset($leaflet)) ?>" target="_blank" rel="noopener">View leaflet (PDF)</a>
+          <?php endif; ?>
+          <a class="btn btn--outline" href="<?= e(url('contact')) ?>">Send enquiry</a>
+          <?php if ($waDigits !== ''): ?>
+          <a class="btn btn--outline" href="https://wa.me/<?= e($waDigits) ?>?text=<?= e($waText) ?>" target="_blank" rel="noopener">WhatsApp us</a>
+          <?php endif; ?>
+        </div>
+
+        <div class="product-detail__meta">
+          <span><strong>Category:</strong> <?= e($categoryName) ?></span>
+        </div>
+      </div>
     </div>
+
+    <?php if ($description !== ''): ?>
+    <div class="product__copy" style="margin-top:32px; max-width: 900px;">
+      <?php foreach (preg_split('/\R\s*\R/', $description) ?: [] as $block): ?>
+        <?php $block = trim((string) $block); if ($block === '') { continue; } ?>
+        <?php $lines = array_values(array_filter(array_map('trim', preg_split('/\R/', $block) ?: []), static fn(string $l): bool => $l !== '')); ?>
+        <?php $isList = $lines !== [] && array_reduce($lines, static fn(bool $carry, string $l): bool => $carry && str_starts_with($l, '- '), true); ?>
+        <?php if ($isList): ?>
+          <ul class="bullets">
+            <?php foreach ($lines as $line): ?>
+            <li><?= e(preg_replace('/^- /', '', $line) ?? $line) ?></li>
+            <?php endforeach; ?>
+          </ul>
+        <?php else: ?>
+          <p><?= nl2br(e($block), false) ?></p>
+        <?php endif; ?>
+      <?php endforeach; ?>
+    </div>
+    <?php endif; ?>
 
     <?php if ($composition !== []): ?>
     <div class="spec">
@@ -106,7 +117,7 @@ $waText   = rawurlencode('Hello SMR Agro Nutrients, I would like to know more ab
         <span>Guaranteed (% w/w)</span>
       </div>
       <table>
-        <caption class="visually-hidden">Composition of <?= e($title) ?></caption>
+        <caption class="visually-hidden">Composition of <?= e($fullTitle) ?></caption>
         <tbody>
           <?php foreach ($composition as $row): ?>
           <tr>
@@ -120,6 +131,33 @@ $waText   = rawurlencode('Hello SMR Agro Nutrients, I would like to know more ab
     <?php endif; ?>
   </div>
 </section>
+
+<?php if (count($thumbs) > 1): ?>
+<script>
+(function () {
+  var main = document.getElementById('product-main-image');
+  var thumbs = Array.prototype.slice.call(document.querySelectorAll('.product-detail__thumb[data-image]'));
+  if (!main || !thumbs.length) return;
+
+  thumbs.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var src = btn.getAttribute('data-image');
+      var alt = btn.getAttribute('data-alt') || main.alt;
+      if (!src) return;
+
+      main.src = src;
+      main.alt = alt;
+
+      thumbs.forEach(function (b) {
+        var active = b === btn;
+        b.classList.toggle('is-active', active);
+        b.setAttribute('aria-pressed', active ? 'true' : 'false');
+      });
+    });
+  });
+})();
+</script>
+<?php endif; ?>
 
 <?php if ($related !== []): ?>
 <section class="section section--surface">

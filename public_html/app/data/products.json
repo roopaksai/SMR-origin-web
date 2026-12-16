@@ -588,27 +588,6 @@
         "updated": "2026-12-17"
     },
     {
-        "slug": "tessa",
-        "name": "TESSA",
-        "chemical_name": "Novaluron 5.25% + Indoxacarb 4.5% w/w SC",
-        "category": "insecticides",
-        "status": "published",
-        "featured": false,
-        "order": 290,
-        "image": "images/SMR%20Mockups/Tessa.png",
-        "label_image": "images/SMR%20Mockups/Labels/Tessa.png",
-        "leaflet": "leaflets-smragro/products/Novaluron-5.25%-+-Indoxacarb-4.5%-ww-SC/Leaflet.pdf",
-        "image_alt": "TESSA - Novaluron 5.25% + Indoxacarb 4.5% w/w SC",
-        "description": "",
-        "composition": [],
-        "seo": {
-            "title": "",
-            "description": ""
-        },
-        "created": "2026-12-17",
-        "updated": "2026-12-17"
-    },
-    {
         "slug": "profile",
         "name": "PROFILE",
         "chemical_name": "Profenofos 40% + Cypermethrin 4% EC",
@@ -651,7 +630,7 @@
         "updated": "2026-12-17"
     },
     {
-        "slug": "tessa-chlorantraniliprole-9-3-lambdacyhalothrin-4-6-zc",
+        "slug": "tessa",
         "name": "TESSA",
         "chemical_name": "Chlorantraniliprole 9.3% + Lambdacyhalothrin 4.6% ZC",
         "category": "insecticides",
@@ -1239,17 +1218,17 @@
         "updated": "2026-12-17"
     },
     {
-        "slug": "tomar-metribuzin-70-w-p",
-        "name": "TOMAR",
+        "slug": "m-buzin",
+        "name": "M-BUZIN",
         "chemical_name": "Metribuzin 70% W.P",
         "category": "herbicides",
         "status": "published",
         "featured": false,
         "order": 600,
-        "image": "images/SMR%20Mockups/Tomar.png",
-        "label_image": "images/SMR%20Mockups/Labels/TOMAR.png",
+        "image": "images/SMR%20Mockups/M%20-%20Buzin.png",
+        "label_image": "images/SMR%20Mockups/Labels/M-BUZIN.png",
         "leaflet": "",
-        "image_alt": "TOMAR - Metribuzin 70% W.P",
+        "image_alt": "M-BUZIN - Metribuzin 70% W.P",
         "description": "",
         "composition": [],
         "seo": {
@@ -1260,17 +1239,17 @@
         "updated": "2026-12-17"
     },
     {
-        "slug": "tomar-penoxsulam-1-02-cyhalofop-butyl-5-1-od",
-        "name": "TOMAR",
+        "slug": "desist",
+        "name": "DESIST",
         "chemical_name": "Penoxsulam 1.02% + Cyhalofop-Butyl 5.1% OD",
         "category": "herbicides",
         "status": "published",
         "featured": false,
         "order": 610,
-        "image": "images/SMR%20Mockups/Tomar.png",
-        "label_image": "images/SMR%20Mockups/Labels/TOMAR.png",
+        "image": "images/SMR%20Mockups/Desist.png",
+        "label_image": "images/SMR%20Mockups/Labels/DESIST.png",
         "leaflet": "leaflets-smragro/leaflet-Penoxsulam%201.02%%20+%20Cyhalofop-Butyl%205.1%%20OD%20(3).pdf",
-        "image_alt": "TOMAR - Penoxsulam 1.02% + Cyhalofop-Butyl 5.1% OD",
+        "image_alt": "DESIST - Penoxsulam 1.02% + Cyhalofop-Butyl 5.1% OD",
         "description": "",
         "composition": [],
         "seo": {
@@ -1533,8 +1512,8 @@
         "updated": "2026-12-17"
     },
     {
-        "slug": "prasie",
-        "name": "PRASIE",
+        "slug": "praise",
+        "name": "PRAISE",
         "chemical_name": "N-P-K (19-19-19)",
         "category": "fertilizers",
         "status": "published",
@@ -1543,7 +1522,7 @@
         "image": "images/SMR%20Mockups/Praise.png",
         "label_image": "",
         "leaflet": "",
-        "image_alt": "PRASIE - N-P-K (19-19-19)",
+        "image_alt": "PRAISE - N-P-K (19-19-19)",
         "description": "",
         "composition": [],
         "seo": {

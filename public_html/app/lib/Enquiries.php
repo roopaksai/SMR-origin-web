@@ -70,6 +70,10 @@ final class Enquiries
         $value = trim((string) $value);
         $value = str_replace(["\r\n", "\r"], "\n", $value);
 
-        return mb_substr($value, 0, 2000);
+        if (function_exists('mb_substr')) {
+            return mb_substr($value, 0, 2000);
+        }
+
+        return substr($value, 0, 2000);
     }
 }

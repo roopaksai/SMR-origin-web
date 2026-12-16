@@ -87,14 +87,19 @@ final class Seo
     {
         $text = trim(preg_replace('/\s+/', ' ', strip_tags($text)) ?? '');
 
-        if (mb_strlen($text) <= $limit) {
+        $len = function_exists('mb_strlen') ? mb_strlen($text) : strlen($text);
+        if ($len <= $limit) {
             return $text;
         }
 
-        $cut = mb_substr($text, 0, $limit);
-        $pos = mb_strrpos($cut, ' ');
+        $cut = function_exists('mb_substr') ? mb_substr($text, 0, $limit) : substr($text, 0, $limit);
+        $pos = function_exists('mb_strrpos') ? mb_strrpos($cut, ' ') : strrpos($cut, ' ');
 
-        return ($pos !== false ? mb_substr($cut, 0, $pos) : $cut) . '…';
+        $trimmed = $pos !== false
+            ? (function_exists('mb_substr') ? mb_substr($cut, 0, $pos) : substr($cut, 0, $pos))
+            : $cut;
+
+        return $trimmed . '…';
     }
 
     private static function build(
