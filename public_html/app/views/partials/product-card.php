@@ -1,7 +1,7 @@
 <?php
 /** Reusable product card: listings, related products, search results. */
 $name  = (string) $product['name'];
-$grade = (string) ($product['subtitle'] ?? '');
+$grade = (string) ($product['chemical_name'] ?? $product['subtitle'] ?? '');
 $search = strtolower($name . ' ' . $grade . ' ' . Categories::name((string) $product['category']));
 ?>
 <article class="product-card" data-name="<?= e($search) ?>">

@@ -1,19 +1,20 @@
 <?php
 /**
- * ONE template for every fertilizer. Adding a product is a JSON record,
+ * ONE template for every product. Adding a product is a JSON record,
  * not a new PHP file.
  *
  * @var array $product
  */
 $categoryName = Categories::name((string) $product['category']);
 $title        = (string) $product['name'];
-if (($product['subtitle'] ?? '') !== '') {
-    $title .= ' (' . $product['subtitle'] . ')';
+$chemicalName = trim((string) ($product['chemical_name'] ?? $product['subtitle'] ?? ''));
+if ($chemicalName !== '') {
+    $title .= ' (' . $chemicalName . ')';
 }
 
 $composition = $product['composition'] ?? [];
-$advantages  = $product['advantages'] ?? [];
-$crops       = $product['crops'] ?? [];
+$description = trim((string) ($product['description'] ?? ''));
+$labelImage  = trim((string) ($product['label_image'] ?? ''));
 $related     = Products::related($product, 3);
 
 $waDigits = Settings::phoneDigits('whatsapp');
@@ -37,28 +38,45 @@ $waText   = rawurlencode('Hello SMR Agro Nutrients, I would like to know more ab
         <span class="product__grade"><?= e($categoryName) ?></span>
 
         <div class="product__copy">
-          <?php foreach ($product['intro'] ?? [] as $paragraph): ?>
-          <p><?= e($paragraph) ?></p>
-          <?php endforeach; ?>
-
-          <?php if ($advantages !== [] || $crops !== []): ?>
-          <?php if (($product['advantages_title'] ?? '') !== ''): ?>
-          <p><strong><?= e($product['advantages_title']) ?></strong></p>
-          <?php endif; ?>
-
-          <ul class="bullets">
-            <?php foreach ($advantages as $bullet): ?>
-            <li><?= e($bullet) ?></li>
+          <?php if ($description !== ''): ?>
+            <?php foreach (preg_split('/\R\s*\R/', $description) ?: [] as $block): ?>
+              <?php $block = trim((string) $block); if ($block === '') { continue; } ?>
+              <?php $lines = array_values(array_filter(array_map('trim', preg_split('/\R/', $block) ?: []), static fn(string $l): bool => $l !== '')); ?>
+              <?php $isList = $lines !== [] && array_reduce($lines, static fn(bool $carry, string $l): bool => $carry && str_starts_with($l, '- '), true); ?>
+              <?php if ($isList): ?>
+                <ul class="bullets">
+                  <?php foreach ($lines as $line): ?>
+                  <li><?= e(preg_replace('/^- /', '', $line) ?? $line) ?></li>
+                  <?php endforeach; ?>
+                </ul>
+              <?php else: ?>
+                <p><?= nl2br(e($block), false) ?></p>
+              <?php endif; ?>
             <?php endforeach; ?>
-            <?php if ($crops !== []): ?>
-            <li>Crops: <?= e(implode(', ', $crops)) ?>.</li>
-            <?php endif; ?>
-          </ul>
-          <?php endif; ?>
+          <?php else: ?>
+            <?php foreach ($product['intro'] ?? [] as $paragraph): ?>
+            <p><?= e($paragraph) ?></p>
+            <?php endforeach; ?>
 
-          <?php foreach ($product['outro'] ?? [] as $paragraph): ?>
-          <p><?= e($paragraph) ?></p>
-          <?php endforeach; ?>
+            <?php $advantages = $product['advantages'] ?? []; $crops = $product['crops'] ?? []; ?>
+            <?php if ($advantages !== [] || $crops !== []): ?>
+            <?php if (($product['advantages_title'] ?? '') !== ''): ?>
+            <p><strong><?= e($product['advantages_title']) ?></strong></p>
+            <?php endif; ?>
+            <ul class="bullets">
+              <?php foreach ($advantages as $bullet): ?>
+              <li><?= e($bullet) ?></li>
+              <?php endforeach; ?>
+              <?php if ($crops !== []): ?>
+              <li>Crops: <?= e(implode(', ', $crops)) ?>.</li>
+              <?php endif; ?>
+            </ul>
+            <?php endif; ?>
+
+            <?php foreach ($product['outro'] ?? [] as $paragraph): ?>
+            <p><?= e($paragraph) ?></p>
+            <?php endforeach; ?>
+          <?php endif; ?>
         </div>
       </div>
 

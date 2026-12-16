@@ -141,27 +141,25 @@ final class Products
         }
 
         $product = [
-            'slug'            => $slug,
-            'name'            => $name,
-            'subtitle'        => trim((string) ($input['subtitle'] ?? '')),
-            'category'        => $category,
-            'status'          => ($input['status'] ?? 'draft') === 'published' ? 'published' : 'draft',
-            'featured'        => !empty($input['featured']),
-            'order'           => (int) ($input['order'] ?? 100),
-            'image'           => trim((string) ($input['image'] ?? '')),
-            'image_alt'       => trim((string) ($input['image_alt'] ?? '')),
-            'intro'           => self::lines($input['intro'] ?? []),
-            'advantages_title' => trim((string) ($input['advantages_title'] ?? '')),
-            'advantages'      => self::lines($input['advantages'] ?? []),
-            'crops'           => self::lines($input['crops'] ?? []),
-            'outro'           => self::lines($input['outro'] ?? []),
-            'composition'     => self::pairs($input['composition'] ?? []),
-            'seo'             => [
+            'slug'          => $slug,
+            'name'          => $name,
+            'chemical_name' => trim((string) ($input['chemical_name'] ?? $input['subtitle'] ?? '')),
+            'category'      => $category,
+            'status'        => ($input['status'] ?? 'draft') === 'published' ? 'published' : 'draft',
+            'featured'      => !empty($input['featured']),
+            'order'         => (int) ($input['order'] ?? 100),
+            'image'         => trim((string) ($input['image'] ?? '')),
+            'label_image'   => trim((string) ($input['label_image'] ?? '')),
+            'leaflet'       => trim((string) ($input['leaflet'] ?? '')),
+            'image_alt'     => trim((string) ($input['image_alt'] ?? '')),
+            'description'   => trim((string) ($input['description'] ?? '')),
+            'composition'   => self::pairs($input['composition'] ?? []),
+            'seo'           => [
                 'title'       => trim((string) ($input['seo']['title'] ?? '')),
                 'description' => trim((string) ($input['seo']['description'] ?? '')),
             ],
-            'created'         => $created ?? $now,
-            'updated'         => $now,
+            'created'       => $created ?? $now,
+            'updated'       => $now,
         ];
 
         if ($index === null) {

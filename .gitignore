@@ -7,6 +7,7 @@ _jstest.html
 _trash/
 
 # Original unoptimized images (replaced by WebP)
+SMR Mockups/
 public_html/images/*.jpg
 public_html/images/big_*.png
 public_html/images/eme_prod.jpg

@@ -1,22 +1,32 @@
 [
     {
-        "slug": "water-soluble-speciality",
-        "name": "100% WATER SOLUBLE FERTILIZERS",
+        "slug": "insecticides",
+        "name": "Insecticides",
         "order": 10
     },
     {
-        "slug": "secondary-nutrients",
-        "name": "SECONDARY NUTRIENT FERTILIZERS",
+        "slug": "fungicides",
+        "name": "Fungicides",
         "order": 20
     },
     {
-        "slug": "micro-nutrients",
-        "name": "MICRO NUTRIENTS",
+        "slug": "herbicides",
+        "name": "Herbicides",
         "order": 30
     },
     {
-        "slug": "organic-products",
-        "name": "ORGANIC PRODUCTS",
+        "slug": "plant-growth-regulators",
+        "name": "Plant Growth Regulators",
         "order": 40
+    },
+    {
+        "slug": "biostimulants",
+        "name": "Biostimulants",
+        "order": 50
+    },
+    {
+        "slug": "fertilizers",
+        "name": "Fertilizers",
+        "order": 60
     }
 ]

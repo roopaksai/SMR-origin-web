@@ -27,7 +27,7 @@ final class Seo
     public static function forProduct(array $product): array
     {
         $name     = (string) ($product['name'] ?? '');
-        $subtitle = (string) ($product['subtitle'] ?? '');
+        $subtitle = trim((string) ($product['chemical_name'] ?? $product['subtitle'] ?? ''));
         $heading  = $subtitle !== '' ? $name . ' (' . $subtitle . ')' : $name;
 
         $title = trim((string) ($product['seo']['title'] ?? ''));
@@ -37,7 +37,10 @@ final class Seo
 
         $description = trim((string) ($product['seo']['description'] ?? ''));
         if ($description === '') {
-            $first       = (string) ($product['intro'][0] ?? '');
+            $first       = trim((string) ($product['description'] ?? ''));
+            if ($first === '' && !empty($product['intro'])) {
+                $first = (string) ($product['intro'][0] ?? '');
+            }
             $description = $first !== ''
                 ? self::shorten($first, 158)
                 : $heading . ' from SMR Agro Nutrients, available across Telangana and Andhra Pradesh.';
@@ -140,15 +143,24 @@ final class Seo
     private static function productSchema(array $product, string $canonical): array
     {
         $name = (string) ($product['name'] ?? '');
-        if (($product['subtitle'] ?? '') !== '') {
-            $name .= ' ' . $product['subtitle'];
+        $subtitle = trim((string) ($product['chemical_name'] ?? $product['subtitle'] ?? ''));
+        if ($subtitle !== '') {
+            $name .= ' ' . $subtitle;
+        }
+
+        $descSource = trim((string) ($product['description'] ?? ''));
+        if ($descSource === '' && !empty($product['intro'])) {
+            $descSource = (string) ($product['intro'][0] ?? '');
+        }
+        if ($descSource === '') {
+            $descSource = $name;
         }
 
         $schema = [
             '@context'     => 'https://schema.org',
             '@type'        => 'Product',
             'name'         => $name,
-            'description'  => self::shorten((string) ($product['intro'][0] ?? $name), 300),
+            'description'  => self::shorten($descSource, 300),
             'url'          => $canonical,
             'category'     => Categories::name((string) ($product['category'] ?? '')),
             'brand'        => ['@type' => 'Brand', 'name' => 'JAGATHI'],

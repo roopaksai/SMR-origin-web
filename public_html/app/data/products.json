@@ -1,528 +1,1787 @@
 [
     {
-        "slug": "noble",
-        "name": "NOBLE",
-        "subtitle": "MONO AMMONIUM PHOSPATE N-P-K 12-61-0",
-        "category": "water-soluble-speciality",
+        "slug": "prudence",
+        "name": "PRUDENCE",
+        "chemical_name": "Acetamiprid 20% S.P",
+        "category": "insecticides",
         "status": "published",
-        "featured": true,
+        "featured": false,
         "order": 10,
-        "image": "images/noble_prod.png",
-        "image_alt": "NOBLE MONO AMMONIUM PHOSPATE N-P-K 12-61-0 pack",
-        "intro": [
-            "Jagathi MAP is a fully water-soluble fertilizer, a highly efficient source of phosphorus and nitrogen for plants. MAP is recommended for use at the beginning growth stage of the crop, because phosphorus availability is crucial for the establishment of root system. MAP can supply high quality source of phosphorus during crop growth cycle. Its high purity and water-solubility make MAP an ideal fertilizer for Fertigation and foliar application. MAP is suitable for preparation of fertilizer blends and production of liquid fertilizers.",
-            "Jagathi MAP is not only an efficient source of phosphorous but also facilitates plant uptake of the phosphorous naturally present in the soil. This is due to the ammonium (NH4+) in MAP, which lowers the pH in the root zone and thus enhances phosphorous availability Crops: Fruit trees, Vegetables, Cash crops, Sugar crops, plantation crops etc"
-        ],
-        "advantages_title": "Advantages of Noble Mono Ammonium Phosphate â€“ N-P-K (MAP) 12-61-0:",
-        "advantages": [
-            "Free-flowing, crystalline powder which dissolves speedily and completely in water",
-            "Water-soluble fertilizer containing the highest phosphorous (P) content available",
-            "Useful for uniform and healthy flowering",
-            "Having Nitrogen in ammoniacal (NH4) and offers better control for N-availability",
-            "Virtually free from chloride, sodium and other harmful elements for plants"
-        ],
-        "crops": [],
-        "outro": [],
-        "composition": [
-            {
-                "parameter": "Ammoniacal Nitrogen (as NH4)",
-                "value": "12 % min"
-            },
-            {
-                "parameter": "Water Soluble Phosphate (as P2O5)",
-                "value": "61 % min"
-            },
-            {
-                "parameter": "Sodium (as NaCl)",
-                "value": "0.5 % max"
-            },
-            {
-                "parameter": "Matter Insoluble in water",
-                "value": "0.5 % max"
-            },
-            {
-                "parameter": "Moisture Content",
-                "value": "0.5 % max"
-            }
-        ],
+        "image": "images/SMR%20Mockups/Prudence.png",
+        "label_image": "images/SMR%20Mockups/Labels/Backup_of_PRUDENCE%2050g%20Box%20Pouch.png",
+        "leaflet": "",
+        "image_alt": "PRUDENCE - Acetamiprid 20% S.P",
+        "description": "",
+        "composition": [],
         "seo": {
             "title": "",
             "description": ""
         },
-        "created": "2026-12-16",
-        "updated": "2026-12-16"
+        "created": "2026-12-17",
+        "updated": "2026-12-17"
     },
     {
-        "slug": "emerald",
-        "name": "EMERALD",
-        "subtitle": "POTASSIUM NITRATE N-P-K 13-00-45",
-        "category": "water-soluble-speciality",
+        "slug": "boston",
+        "name": "BOSTON",
+        "chemical_name": "Bifenthrin 10% EC W/W",
+        "category": "insecticides",
         "status": "published",
-        "featured": true,
+        "featured": false,
         "order": 20,
-        "image": "images/big_emerald_prod.webp",
-        "image_alt": "EMERALD POTASSIUM NITRATE N-P-K 13-00-45 pack",
-        "intro": [
-            "Jagathi Potassium nitrate is a source of potassium and nitrogen, two macronutrients (primary nutrients) essential for plant nutrition and growth. Since healthy growth requires large amounts of nitrogen and potassium, those elements have to be applied to the soil in order to achieve healthy growth."
-        ],
-        "advantages_title": "Advantages of Jagathi - Emerald Potassium Nitrate (KNO3) 13-0-45 :",
-        "advantages": [
-            "Free-flowing, fine crystalline powder which dissolves speedily and completely in water",
-            "Compatible with all water-soluble fertilisers and also majority of pesticides in foliar application",
-            "Useful for excellent fruit setting & fruit development",
-            "Low n/k ratio therefore suitable for all crops and all growing stages in crop",
-            "Virtually free from chloride, sodium & other harmful elements for plants"
-        ],
-        "crops": [
-            "Fruit trees",
-            "Vegetables",
-            "Cash crops",
-            "Sugar crops",
-            "plantation crops",
-            "Hydroponics etc"
-        ],
-        "outro": [],
-        "composition": [
-            {
-                "parameter": "Nitrate Nitrogen (as NO3)",
-                "value": "13 % min"
-            },
-            {
-                "parameter": "Water Soluble Potash (as K2O)",
-                "value": "45 % min"
-            },
-            {
-                "parameter": "Sodium (as Na) (Dry Basis)",
-                "value": "1 % max"
-            },
-            {
-                "parameter": "Total Chlorides (as Cl) (Dry Basis)",
-                "value": "1.5 % max"
-            },
-            {
-                "parameter": "Matter Insoluble in water",
-                "value": "0.05 % max"
-            },
-            {
-                "parameter": "Moisture Content",
-                "value": "0.5 % max"
-            }
-        ],
+        "image": "images/SMR%20Mockups/BOSTON.jpg.png",
+        "label_image": "images/SMR%20Mockups/Labels/Boston.png",
+        "leaflet": "leaflets-smragro/products/Bifenthrin%2010%%20EC%20ww/Bifenthrin%2010%%20EC%20ww%20Leaflet.pdf",
+        "image_alt": "BOSTON - Bifenthrin 10% EC W/W",
+        "description": "",
+        "composition": [],
         "seo": {
             "title": "",
             "description": ""
         },
-        "created": "2026-12-16",
-        "updated": "2026-12-16"
+        "created": "2026-12-17",
+        "updated": "2026-12-17"
     },
     {
-        "slug": "zest",
-        "name": "ZEST",
-        "subtitle": "MONO POTASSIUM PHOSPHATE N-P-K 0-52-34",
-        "category": "water-soluble-speciality",
+        "slug": "liam-gr",
+        "name": "LIAM-GR",
+        "chemical_name": "Chlorantranniliprole 0.4% W/W GR",
+        "category": "insecticides",
         "status": "published",
-        "featured": true,
+        "featured": false,
         "order": 30,
-        "image": "images/big_zest_prod.webp",
-        "image_alt": "ZEST MONO POTASSIUM PHOSPHATE N-P-K 0-52-34 pack",
-        "intro": [
-            "Jagathi MKP is a fully water soluble fertilizer, highly efficient source of phosphorus and potassium forplants. MKP is the preferred source of phosphorous and potassium where nitrogen fertilization should be limited. It is preferred source of P & K fertilizers at early stage for establishment of root system and also at the reproductive stages of crops growth as it helps to induce flowering. MKP can be applied in combination with other fertilizers to meet crop nutritional needs throughout the growth cycle. Its high purity and water-solubility make MKP an ideal fertilizer for fertigation and for foliar application. Additionally, MKP is suitable for preparation of fertilizer blends and production of liquid fertilizers. When applied as foliar spray, MKP acts as a suppressor of powdery mildew.",
-            "Jagathi MAP is not only an efficient source of phosphorous but also facilitates plant uptake of the phosphorous naturally present in the soil. This is due to the ammonium (NH4+) in MAP, which lowers the pH in the root zone and thus enhances phosphorous availability. Crops: Field-crops, vegetables, Fruit trees etc."
-        ],
-        "advantages_title": "Advantages of Jagathi Zest Mono Potassium Phosphate-KH2PO4 (MKP) 00-52-34 :",
-        "advantages": [
-            "Free-flowing, fine crystalline powder which dissolves speedily and completely in water.",
-            "Concentrated water-soluble fertilizer containing both P and K important nutrients.",
-            "Best suited for excellent flowering and fruit setting / fruit development.",
-            "Foliar application has significant controlling effects on fungal diseases and also Compatible with majority of pesticides.",
-            "Low EC and salt index.",
-            "Source for P and K elements, allow free selection of desired Nitrogen source at crop stages when Nitrogen is required.",
-            "Virtually free from Chloride, Sodium and other harmful elements for plants."
-        ],
-        "crops": [],
-        "outro": [],
-        "composition": [
-            {
-                "parameter": "Water Soluble Phosphate (as P2O5)",
-                "value": "52 % min"
-            },
-            {
-                "parameter": "Water Soluble Potash (as K2O)",
-                "value": "34 % min"
-            },
-            {
-                "parameter": "Sodium (as NaCl â€“ Dry Basis)",
-                "value": "0.025 % max"
-            },
-            {
-                "parameter": "Moisture Content",
-                "value": "0.5 % max"
-            }
-        ],
+        "image": "images/SMR%20Mockups/Liam%20-%20GR.png",
+        "label_image": "images/SMR%20Mockups/Labels/Liam%20Gr.png",
+        "leaflet": "",
+        "image_alt": "LIAM-GR - Chlorantranniliprole 0.4% W/W GR",
+        "description": "",
+        "composition": [],
         "seo": {
             "title": "",
             "description": ""
         },
-        "created": "2026-12-16",
-        "updated": "2026-12-16"
+        "created": "2026-12-17",
+        "updated": "2026-12-17"
     },
     {
-        "slug": "praise",
-        "name": "PRAISE",
-        "subtitle": "N-P-K 19-11-11 + TE",
-        "category": "water-soluble-speciality",
+        "slug": "liam",
+        "name": "LIAM",
+        "chemical_name": "Chlorantraniliprole 18.5% w/w SC",
+        "category": "insecticides",
         "status": "published",
-        "featured": true,
+        "featured": false,
         "order": 40,
-        "image": "images/praise_prod.png",
-        "image_alt": "PRAISE NPK 19-11-11 + TE water soluble fertilizer pack",
-        "intro": [
-            "Crystalline, fully water soluble NPK fertilizers are specially developed for Fertigation and Foliar application enriched with magnesium & micro nutrients which are essential to the plant."
-        ],
-        "advantages_title": "Advantages of Jagathi PRAISE NPK 19-11-11 + TE :",
-        "advantages": [
-            "Quick and fast growth",
-            "Avoid Mg and Micro-nutrient deficiencies",
-            "Suitable for early stage for steady growth",
-            "Improves Photosynthesis",
-            "Avoid fruit drop"
-        ],
-        "crops": [],
-        "outro": [],
-        "composition": [
-            {
-                "parameter": "Total Nitrogen (N)",
-                "value": "19 % min"
-            },
-            {
-                "parameter": "Water Soluble Phosphate (as P2O5)",
-                "value": "11% min"
-            },
-            {
-                "parameter": "Water Soluble Potash (as K2O)",
-                "value": "11% min"
-            },
-            {
-                "parameter": "Sulphur (as S)",
-                "value": "8.5% min"
-            },
-            {
-                "parameter": "Magnesium (as Mg)",
-                "value": "3% min"
-            },
-            {
-                "parameter": "Zinc (as EDTA Zn)",
-                "value": "0.05%"
-            },
-            {
-                "parameter": "Ferrous (as EDTA Fe)",
-                "value": "0.03%"
-            },
-            {
-                "parameter": "Manganese (as EDTA Mn)",
-                "value": "0.03%"
-            },
-            {
-                "parameter": "Cupper (Cu)",
-                "value": "0.02%"
-            },
-            {
-                "parameter": "Boron (as B)",
-                "value": "0.01%"
-            },
-            {
-                "parameter": "Molybdenum(Mo)",
-                "value": "0.0035%"
-            }
-        ],
+        "image": "images/SMR%20Mockups/Liam.png",
+        "label_image": "",
+        "leaflet": "leaflets-smragro/products/Chlorantraniliprole%2018.5%%20ww%20SC/Chlorantraniliprole%2018.5%%20ww%20SC%20Leaflet.pdf",
+        "image_alt": "LIAM - Chlorantraniliprole 18.5% w/w SC",
+        "description": "",
+        "composition": [],
         "seo": {
             "title": "",
             "description": ""
         },
-        "created": "2026-12-16",
-        "updated": "2026-12-16"
+        "created": "2026-12-17",
+        "updated": "2026-12-17"
     },
     {
-        "slug": "lush",
-        "name": "LUSH",
-        "subtitle": "POTASSIUM SULPHATE 0-0-50",
-        "category": "water-soluble-speciality",
+        "slug": "hadlee",
+        "name": "HADLEE",
+        "chemical_name": "Chlorantranilipole 4.3% w/w + Abamectin 1.7% w/w SC",
+        "category": "insecticides",
         "status": "published",
-        "featured": true,
+        "featured": false,
         "order": 50,
-        "image": "images/lush_prod.png",
-        "image_alt": "LUSH POTASSIUM SULPHATE 0-0-50 pack",
-        "intro": [
-            "Srusti SOP is the most popular chloride free fertilizer containing essential nutrients Potassium and Sulphur in high concentration. It is used to apply chloride sensitive crops for meeting of Potash requirement. It is ideally suited for Fertigation and Foliar application. Fertigation with SOP improves the uptake of potassium and Sulphate by the plant roots. It can be mixed with phosphates, Magnesium and Calcium fertilizers to prepare nutrient solutions with no risk of clogging of the irrigation system. Foliar feeding with WSSOP results in higher and better quality of yields. It is free of harmful elements Free-flowing, fine crystalline powder which is fully soluble in water"
-        ],
-        "advantages_title": "Advantages of Jagathi Water Soluble Sulphate of Potash â€“ K2SO4 â€“ 00-00-50 (WSSOP) :",
-        "advantages": [
-            "It can be applied along with all water-soluble fertilizers except calcium fertilizers.",
-            "Can be applied in combination with n, np and pk fertilizers according to crop needs.",
-            "Contains Sulphur which helps to improve shelf life of fruits besides sugar content.",
-            "Useful for fruit quality, bumper fruit weight, fruit color, shining etc."
-        ],
-        "crops": [
-            "Tobacco",
-            "Fruit crops",
-            "Onions",
-            "Hydroponics etc"
-        ],
-        "outro": [],
-        "composition": [
-            {
-                "parameter": "Potash Content (as K2O)",
-                "value": "50 % min"
-            },
-            {
-                "parameter": "Sulphur (as S)",
-                "value": "17.5 % min"
-            },
-            {
-                "parameter": "Total Chlorides (as Cl)",
-                "value": "2.5 % max"
-            },
-            {
-                "parameter": "Sodium (as NaCl )",
-                "value": "2.0 % max"
-            },
-            {
-                "parameter": "Moisture Content",
-                "value": "1.5% max"
-            }
-        ],
+        "image": "images/SMR%20Mockups/Hadlee.png",
+        "label_image": "images/SMR%20Mockups/Labels/Hadlee.png",
+        "leaflet": "",
+        "image_alt": "HADLEE - Chlorantranilipole 4.3% w/w + Abamectin 1.7% w/w SC",
+        "description": "",
+        "composition": [],
         "seo": {
             "title": "",
             "description": ""
         },
-        "created": "2026-12-16",
-        "updated": "2026-12-16"
+        "created": "2026-12-17",
+        "updated": "2026-12-17"
+    },
+    {
+        "slug": "cora",
+        "name": "CORA",
+        "chemical_name": "Chlorpriphos 50% E.C",
+        "category": "insecticides",
+        "status": "published",
+        "featured": false,
+        "order": 60,
+        "image": "images/SMR%20Mockups/Cora.png",
+        "label_image": "images/SMR%20Mockups/Labels/Cora.png",
+        "leaflet": "",
+        "image_alt": "CORA - Chlorpriphos 50% E.C",
+        "description": "",
+        "composition": [],
+        "seo": {
+            "title": "",
+            "description": ""
+        },
+        "created": "2026-12-17",
+        "updated": "2026-12-17"
+    },
+    {
+        "slug": "karen",
+        "name": "KAREN",
+        "chemical_name": "Chlorpyriphos 20% E.C",
+        "category": "insecticides",
+        "status": "published",
+        "featured": false,
+        "order": 70,
+        "image": "images/SMR%20Mockups/KAREN.png",
+        "label_image": "images/SMR%20Mockups/Labels/KAREN.png",
+        "leaflet": "",
+        "image_alt": "KAREN - Chlorpyriphos 20% E.C",
+        "description": "",
+        "composition": [],
+        "seo": {
+            "title": "",
+            "description": ""
+        },
+        "created": "2026-12-17",
+        "updated": "2026-12-17"
+    },
+    {
+        "slug": "sam",
+        "name": "SAM",
+        "chemical_name": "Chlorpyriphos 50% + Cypermethrin 5% EC",
+        "category": "insecticides",
+        "status": "published",
+        "featured": false,
+        "order": 80,
+        "image": "images/SMR%20Mockups/Sam.png",
+        "label_image": "",
+        "leaflet": "leaflets-smragro/products/Chlorpyriphos-50%-+-Cypermethrin-5%-EC/Leaflet.pdf",
+        "image_alt": "SAM - Chlorpyriphos 50% + Cypermethrin 5% EC",
+        "description": "",
+        "composition": [],
+        "seo": {
+            "title": "",
+            "description": ""
+        },
+        "created": "2026-12-17",
+        "updated": "2026-12-17"
+    },
+    {
+        "slug": "leo",
+        "name": "LEO",
+        "chemical_name": "Cyantraniliprole 10.26% (OD)",
+        "category": "insecticides",
+        "status": "published",
+        "featured": false,
+        "order": 90,
+        "image": "images/SMR%20Mockups/leo%20bottle.png",
+        "label_image": "",
+        "leaflet": "",
+        "image_alt": "LEO - Cyantraniliprole 10.26% (OD)",
+        "description": "",
+        "composition": [],
+        "seo": {
+            "title": "",
+            "description": ""
+        },
+        "created": "2026-12-17",
+        "updated": "2026-12-17"
+    },
+    {
+        "slug": "ciaran",
+        "name": "CIARAN",
+        "chemical_name": "Cypermethrin 10% E.C",
+        "category": "insecticides",
+        "status": "published",
+        "featured": false,
+        "order": 100,
+        "image": "images/SMR%20Mockups/Ciaran.png",
+        "label_image": "images/SMR%20Mockups/Labels/Ciaran.png",
+        "leaflet": "leaflets-smragro/products/Cypermethrin-10%-E.C/Leaflet.pdf",
+        "image_alt": "CIARAN - Cypermethrin 10% E.C",
+        "description": "",
+        "composition": [],
+        "seo": {
+            "title": "",
+            "description": ""
+        },
+        "created": "2026-12-17",
+        "updated": "2026-12-17"
+    },
+    {
+        "slug": "piper",
+        "name": "PIPER",
+        "chemical_name": "Cypermethrin 25% E.C",
+        "category": "insecticides",
+        "status": "published",
+        "featured": false,
+        "order": 110,
+        "image": "images/SMR%20Mockups/Piper.png",
+        "label_image": "images/SMR%20Mockups/Labels/Piper.png",
+        "leaflet": "leaflets-smragro/products/Cypermethrin-25%-E.C/Leaflet.pdf",
+        "image_alt": "PIPER - Cypermethrin 25% E.C",
+        "description": "",
+        "composition": [],
+        "seo": {
+            "title": "",
+            "description": ""
+        },
+        "created": "2026-12-17",
+        "updated": "2026-12-17"
+    },
+    {
+        "slug": "cresa",
+        "name": "CRESA",
+        "chemical_name": "Deltamethrin 11% E.C",
+        "category": "insecticides",
+        "status": "published",
+        "featured": false,
+        "order": 120,
+        "image": "images/SMR%20Mockups/CRESA.jpg.png",
+        "label_image": "images/SMR%20Mockups/Labels/Cresa.png",
+        "leaflet": "",
+        "image_alt": "CRESA - Deltamethrin 11% E.C",
+        "description": "",
+        "composition": [],
+        "seo": {
+            "title": "",
+            "description": ""
+        },
+        "created": "2026-12-17",
+        "updated": "2026-12-17"
+    },
+    {
+        "slug": "dill",
+        "name": "DILL",
+        "chemical_name": "Diafenthiuron 50% WP",
+        "category": "insecticides",
+        "status": "published",
+        "featured": false,
+        "order": 130,
+        "image": "images/SMR%20Mockups/Dill.png",
+        "label_image": "images/SMR%20Mockups/Labels/Dill_Diafenthiuron%2050%%20WP%202.png",
+        "leaflet": "leaflets-smragro/products/Diafenthiuron-50%-WP/Leaflet.pdf",
+        "image_alt": "DILL - Diafenthiuron 50% WP",
+        "description": "",
+        "composition": [],
+        "seo": {
+            "title": "",
+            "description": ""
+        },
+        "created": "2026-12-17",
+        "updated": "2026-12-17"
+    },
+    {
+        "slug": "g-gor",
+        "name": "G-GOR",
+        "chemical_name": "Dimenthoate 30% E.C",
+        "category": "insecticides",
+        "status": "published",
+        "featured": false,
+        "order": 140,
+        "image": "images/SMR%20Mockups/G-Gor.png",
+        "label_image": "images/SMR%20Mockups/Labels/G-Gor.png",
+        "leaflet": "",
+        "image_alt": "G-GOR - Dimenthoate 30% E.C",
+        "description": "",
+        "composition": [],
+        "seo": {
+            "title": "",
+            "description": ""
+        },
+        "created": "2026-12-17",
+        "updated": "2026-12-17"
+    },
+    {
+        "slug": "larsan",
+        "name": "LARSAN",
+        "chemical_name": "Dinotefuran 15% + Pymetrozine 45% WG",
+        "category": "insecticides",
+        "status": "published",
+        "featured": false,
+        "order": 150,
+        "image": "images/SMR%20Mockups/Larsan.png",
+        "label_image": "images/SMR%20Mockups/Labels/Larsan.png",
+        "leaflet": "leaflets-smragro/products/Dinotefuran-15%-+-Pymetrozine-45%-WG/Leaflet.pdf",
+        "image_alt": "LARSAN - Dinotefuran 15% + Pymetrozine 45% WG",
+        "description": "",
+        "composition": [],
+        "seo": {
+            "title": "",
+            "description": ""
+        },
+        "created": "2026-12-17",
+        "updated": "2026-12-17"
+    },
+    {
+        "slug": "rafael",
+        "name": "RAFAEL",
+        "chemical_name": "Dinotefuran 20% w/w SG",
+        "category": "insecticides",
+        "status": "published",
+        "featured": false,
+        "order": 160,
+        "image": "images/SMR%20Mockups/Rafael.png",
+        "label_image": "images/SMR%20Mockups/Labels/Rafael.png",
+        "leaflet": "leaflets-smragro/products/DINOTEFURAN-20%-WW-SG/Leaflet.pdf",
+        "image_alt": "RAFAEL - Dinotefuran 20% w/w SG",
+        "description": "",
+        "composition": [],
+        "seo": {
+            "title": "",
+            "description": ""
+        },
+        "created": "2026-12-17",
+        "updated": "2026-12-17"
+    },
+    {
+        "slug": "punch",
+        "name": "PUNCH",
+        "chemical_name": "Emamectin Benoate 5% SG",
+        "category": "insecticides",
+        "status": "published",
+        "featured": false,
+        "order": 170,
+        "image": "images/SMR%20Mockups/Punch.png",
+        "label_image": "images/SMR%20Mockups/Labels/PUNCH.png",
+        "leaflet": "",
+        "image_alt": "PUNCH - Emamectin Benoate 5% SG",
+        "description": "",
+        "composition": [],
+        "seo": {
+            "title": "",
+            "description": ""
+        },
+        "created": "2026-12-17",
+        "updated": "2026-12-17"
+    },
+    {
+        "slug": "fern",
+        "name": "FERN",
+        "chemical_name": "Ethion 40% + Cypermethrin 5% EC",
+        "category": "insecticides",
+        "status": "published",
+        "featured": false,
+        "order": 180,
+        "image": "images/SMR%20Mockups/Fern.png",
+        "label_image": "images/SMR%20Mockups/Labels/Fern.png",
+        "leaflet": "leaflets-smragro/products/Ethion-40%-+-Cypermethrin-5%-EC/Leaflet.pdf",
+        "image_alt": "FERN - Ethion 40% + Cypermethrin 5% EC",
+        "description": "",
+        "composition": [],
+        "seo": {
+            "title": "",
+            "description": ""
+        },
+        "created": "2026-12-17",
+        "updated": "2026-12-17"
+    },
+    {
+        "slug": "elena",
+        "name": "ELENA",
+        "chemical_name": "Fenpyroximate 5% EC",
+        "category": "insecticides",
+        "status": "published",
+        "featured": false,
+        "order": 190,
+        "image": "images/SMR%20Mockups/Elena.png",
+        "label_image": "images/SMR%20Mockups/Labels/Elena%20Pdf.png",
+        "leaflet": "leaflets-smragro/products/Fenpyroximate-5%-EC/Leaflet.pdf",
+        "image_alt": "ELENA - Fenpyroximate 5% EC",
+        "description": "",
+        "composition": [],
+        "seo": {
+            "title": "",
+            "description": ""
+        },
+        "created": "2026-12-17",
+        "updated": "2026-12-17"
+    },
+    {
+        "slug": "will-gr",
+        "name": "WILL-GR",
+        "chemical_name": "Fipronil 0.6% w/w GR",
+        "category": "insecticides",
+        "status": "published",
+        "featured": false,
+        "order": 200,
+        "image": "images/SMR%20Mockups/Will-%20Gr.png",
+        "label_image": "images/SMR%20Mockups/Labels/WILL.png",
+        "leaflet": "leaflets-smragro/leaflet-Fipronil%200.6%%20ww%20GR%20(4).pdf",
+        "image_alt": "WILL-GR - Fipronil 0.6% w/w GR",
+        "description": "",
+        "composition": [],
+        "seo": {
+            "title": "",
+            "description": ""
+        },
+        "created": "2026-12-17",
+        "updated": "2026-12-17"
+    },
+    {
+        "slug": "clone",
+        "name": "CLONE",
+        "chemical_name": "Fipronil 40% + Imidacloprid 40% WG",
+        "category": "insecticides",
+        "status": "published",
+        "featured": false,
+        "order": 210,
+        "image": "images/SMR%20Mockups/Clone%20Pouch.png",
+        "label_image": "images/SMR%20Mockups/Labels/Clone.png",
+        "leaflet": "leaflets-smragro/products/Fipronil-40%-+-Imidacloprid-40%-WG/Leaflet.pdf",
+        "image_alt": "CLONE - Fipronil 40% + Imidacloprid 40% WG",
+        "description": "",
+        "composition": [],
+        "seo": {
+            "title": "",
+            "description": ""
+        },
+        "created": "2026-12-17",
+        "updated": "2026-12-17"
+    },
+    {
+        "slug": "diva",
+        "name": "DIVA",
+        "chemical_name": "Imidacloprid 17.8% SL",
+        "category": "insecticides",
+        "status": "published",
+        "featured": false,
+        "order": 220,
+        "image": "images/SMR%20Mockups/Diva.png",
+        "label_image": "images/SMR%20Mockups/Labels/DIVA.png",
+        "leaflet": "leaflets-smragro/products/IMIDACLOPRID-17.8%-SL/Leaflet.pdf",
+        "image_alt": "DIVA - Imidacloprid 17.8% SL",
+        "description": "",
+        "composition": [],
+        "seo": {
+            "title": "",
+            "description": ""
+        },
+        "created": "2026-12-17",
+        "updated": "2026-12-17"
+    },
+    {
+        "slug": "super-diva",
+        "name": "SUPER DIVA",
+        "chemical_name": "Imidacloprid 30.5% SC",
+        "category": "insecticides",
+        "status": "published",
+        "featured": false,
+        "order": 230,
+        "image": "images/SMR%20Mockups/Super%20Diva.png",
+        "label_image": "",
+        "leaflet": "leaflets-smragro/products/Imidacloprid-30.5%-SC/Leaflet.pdf",
+        "image_alt": "SUPER DIVA - Imidacloprid 30.5% SC",
+        "description": "",
+        "composition": [],
+        "seo": {
+            "title": "",
+            "description": ""
+        },
+        "created": "2026-12-17",
+        "updated": "2026-12-17"
+    },
+    {
+        "slug": "lagom",
+        "name": "LAGOM",
+        "chemical_name": "Lambda Cyhalothrin 2.5% E.C",
+        "category": "insecticides",
+        "status": "published",
+        "featured": false,
+        "order": 240,
+        "image": "images/SMR%20Mockups/Lagom.png",
+        "label_image": "images/SMR%20Mockups/Labels/LAGOM.png",
+        "leaflet": "",
+        "image_alt": "LAGOM - Lambda Cyhalothrin 2.5% E.C",
+        "description": "",
+        "composition": [],
+        "seo": {
+            "title": "",
+            "description": ""
+        },
+        "created": "2026-12-17",
+        "updated": "2026-12-17"
+    },
+    {
+        "slug": "kairos",
+        "name": "KAIROS",
+        "chemical_name": "Lambda Cyhalothrin 5% EC",
+        "category": "insecticides",
+        "status": "published",
+        "featured": false,
+        "order": 250,
+        "image": "images/SMR%20Mockups/KAIROS.png",
+        "label_image": "images/SMR%20Mockups/Labels/KAIROS.png",
+        "leaflet": "leaflets-smragro/products/Lambda-cyhalothrin-5%-EC/Leaflet.pdf",
+        "image_alt": "KAIROS - Lambda Cyhalothrin 5% EC",
+        "description": "",
+        "composition": [],
+        "seo": {
+            "title": "",
+            "description": ""
+        },
+        "created": "2026-12-17",
+        "updated": "2026-12-17"
+    },
+    {
+        "slug": "shloka",
+        "name": "SHLOKA",
+        "chemical_name": "Lufenuron 5.4% EC",
+        "category": "insecticides",
+        "status": "published",
+        "featured": false,
+        "order": 260,
+        "image": "images/SMR%20Mockups/Shloka%2011.png",
+        "label_image": "",
+        "leaflet": "leaflets-smragro/products/Lufenuron-5.4%-EC/Leaflet.pdf",
+        "image_alt": "SHLOKA - Lufenuron 5.4% EC",
+        "description": "",
+        "composition": [],
+        "seo": {
+            "title": "",
+            "description": ""
+        },
+        "created": "2026-12-17",
+        "updated": "2026-12-17"
+    },
+    {
+        "slug": "dov",
+        "name": "DOV",
+        "chemical_name": "Novaluran 5.25% + Emamectin Benzoate 0.9% w/w SC",
+        "category": "insecticides",
+        "status": "published",
+        "featured": false,
+        "order": 270,
+        "image": "images/SMR%20Mockups/Dov.png",
+        "label_image": "",
+        "leaflet": "leaflets-smragro/products/NOVALURAN-5.25%-+-EMAMECTIN-BENZOATE-0.9%-WW-SC/Leaflet.pdf",
+        "image_alt": "DOV - Novaluran 5.25% + Emamectin Benzoate 0.9% w/w SC",
+        "description": "",
+        "composition": [],
+        "seo": {
+            "title": "",
+            "description": ""
+        },
+        "created": "2026-12-17",
+        "updated": "2026-12-17"
+    },
+    {
+        "slug": "monica",
+        "name": "MONICA",
+        "chemical_name": "Novaluron 5.25% + Indoxacarb 4.5% w/w SC",
+        "category": "insecticides",
+        "status": "published",
+        "featured": false,
+        "order": 280,
+        "image": "images/SMR%20Mockups/Monica.png",
+        "label_image": "images/SMR%20Mockups/Labels/Monica.png",
+        "leaflet": "leaflets-smragro/products/Novaluron-5.25%-+-Indoxacarb-4.5%-ww-SC/Leaflet.pdf",
+        "image_alt": "MONICA - Novaluron 5.25% + Indoxacarb 4.5% w/w SC",
+        "description": "",
+        "composition": [],
+        "seo": {
+            "title": "",
+            "description": ""
+        },
+        "created": "2026-12-17",
+        "updated": "2026-12-17"
+    },
+    {
+        "slug": "tessa",
+        "name": "TESSA",
+        "chemical_name": "Novaluron 5.25% + Indoxacarb 4.5% w/w SC",
+        "category": "insecticides",
+        "status": "published",
+        "featured": false,
+        "order": 290,
+        "image": "images/SMR%20Mockups/Tessa.png",
+        "label_image": "images/SMR%20Mockups/Labels/Tessa.png",
+        "leaflet": "leaflets-smragro/products/Novaluron-5.25%-+-Indoxacarb-4.5%-ww-SC/Leaflet.pdf",
+        "image_alt": "TESSA - Novaluron 5.25% + Indoxacarb 4.5% w/w SC",
+        "description": "",
+        "composition": [],
+        "seo": {
+            "title": "",
+            "description": ""
+        },
+        "created": "2026-12-17",
+        "updated": "2026-12-17"
+    },
+    {
+        "slug": "profile",
+        "name": "PROFILE",
+        "chemical_name": "Profenofos 40% + Cypermethrin 4% EC",
+        "category": "insecticides",
+        "status": "published",
+        "featured": false,
+        "order": 300,
+        "image": "images/SMR%20Mockups/Profile.png",
+        "label_image": "images/SMR%20Mockups/Labels/Profile.png",
+        "leaflet": "",
+        "image_alt": "PROFILE - Profenofos 40% + Cypermethrin 4% EC",
+        "description": "",
+        "composition": [],
+        "seo": {
+            "title": "",
+            "description": ""
+        },
+        "created": "2026-12-17",
+        "updated": "2026-12-17"
+    },
+    {
+        "slug": "paola",
+        "name": "PAOLA",
+        "chemical_name": "Profenophos 50% EC",
+        "category": "insecticides",
+        "status": "published",
+        "featured": false,
+        "order": 310,
+        "image": "images/SMR%20Mockups/Paola.png",
+        "label_image": "images/SMR%20Mockups/Labels/PAOL.png",
+        "leaflet": "leaflets-smragro/products/Profenophos-50%-EC/Leaflet.pdf",
+        "image_alt": "PAOLA - Profenophos 50% EC",
+        "description": "",
+        "composition": [],
+        "seo": {
+            "title": "",
+            "description": ""
+        },
+        "created": "2026-12-17",
+        "updated": "2026-12-17"
+    },
+    {
+        "slug": "tessa-chlorantraniliprole-9-3-lambdacyhalothrin-4-6-zc",
+        "name": "TESSA",
+        "chemical_name": "Chlorantraniliprole 9.3% + Lambdacyhalothrin 4.6% ZC",
+        "category": "insecticides",
+        "status": "published",
+        "featured": false,
+        "order": 320,
+        "image": "images/SMR%20Mockups/Tessa.png",
+        "label_image": "images/SMR%20Mockups/Labels/Tessa.png",
+        "leaflet": "leaflets-smragro/products/Chlorantraniliprole%209.3%%20+%20Lambdacyhalothrin%204.6%%20ZC/Chlorantraniliprole%209.3%%20+%20Lambdacyhalothrin%204.6%%20ZC%20Leaflet.pdf",
+        "image_alt": "TESSA - Chlorantraniliprole 9.3% + Lambdacyhalothrin 4.6% ZC",
+        "description": "",
+        "composition": [],
+        "seo": {
+            "title": "",
+            "description": ""
+        },
+        "created": "2026-12-17",
+        "updated": "2026-12-17"
+    },
+    {
+        "slug": "performer",
+        "name": "PERFORMER",
+        "chemical_name": "Propargite 57% EC",
+        "category": "insecticides",
+        "status": "published",
+        "featured": false,
+        "order": 330,
+        "image": "images/SMR%20Mockups/Performer.png",
+        "label_image": "",
+        "leaflet": "leaflets-smragro/products/Propargite-57%-EC/Leaflet.pdf",
+        "image_alt": "PERFORMER - Propargite 57% EC",
+        "description": "",
+        "composition": [],
+        "seo": {
+            "title": "",
+            "description": ""
+        },
+        "created": "2026-12-17",
+        "updated": "2026-12-17"
+    },
+    {
+        "slug": "tambo",
+        "name": "TAMBO",
+        "chemical_name": "Thiamethoxam 25% WG",
+        "category": "insecticides",
+        "status": "published",
+        "featured": false,
+        "order": 340,
+        "image": "images/SMR%20Mockups/Tambo.png",
+        "label_image": "images/SMR%20Mockups/Labels/tambo.png",
+        "leaflet": "leaflets-smragro/products/Thiamethoxam-25%-WG/Leaflet.pdf",
+        "image_alt": "TAMBO - Thiamethoxam 25% WG",
+        "description": "",
+        "composition": [],
+        "seo": {
+            "title": "",
+            "description": ""
+        },
+        "created": "2026-12-17",
+        "updated": "2026-12-17"
+    },
+    {
+        "slug": "thor",
+        "name": "THOR",
+        "chemical_name": "Thiamethoxam 30% FS",
+        "category": "insecticides",
+        "status": "published",
+        "featured": false,
+        "order": 350,
+        "image": "images/SMR%20Mockups/Thor.png",
+        "label_image": "images/SMR%20Mockups/Labels/THOR.png",
+        "leaflet": "leaflets-smragro/products/Thiamethoxam-30%-FS/Leaflet.pdf",
+        "image_alt": "THOR - Thiamethoxam 30% FS",
+        "description": "",
+        "composition": [],
+        "seo": {
+            "title": "",
+            "description": ""
+        },
+        "created": "2026-12-17",
+        "updated": "2026-12-17"
+    },
+    {
+        "slug": "will",
+        "name": "WILL",
+        "chemical_name": "Fipronil 5% SC",
+        "category": "insecticides",
+        "status": "published",
+        "featured": false,
+        "order": 360,
+        "image": "images/SMR%20Mockups/Will.png",
+        "label_image": "",
+        "leaflet": "leaflets-smragro/products/Fipronil-5%-SC/Leaflet.pdf",
+        "image_alt": "WILL - Fipronil 5% SC",
+        "description": "",
+        "composition": [],
+        "seo": {
+            "title": "",
+            "description": ""
+        },
+        "created": "2026-12-17",
+        "updated": "2026-12-17"
+    },
+    {
+        "slug": "thia",
+        "name": "THIA",
+        "chemical_name": "Thiamethoxam 75% SG",
+        "category": "insecticides",
+        "status": "published",
+        "featured": false,
+        "order": 370,
+        "image": "images/SMR%20Mockups/Thia.png",
+        "label_image": "images/SMR%20Mockups/Labels/THIA.png",
+        "leaflet": "",
+        "image_alt": "THIA - Thiamethoxam 75% SG",
+        "description": "",
+        "composition": [],
+        "seo": {
+            "title": "",
+            "description": ""
+        },
+        "created": "2026-12-17",
+        "updated": "2026-12-17"
+    },
+    {
+        "slug": "tolfen",
+        "name": "TOLFEN",
+        "chemical_name": "Tolfenpyrad 15% EC",
+        "category": "insecticides",
+        "status": "published",
+        "featured": false,
+        "order": 380,
+        "image": "images/SMR%20Mockups/TOLFEN.jpg.png",
+        "label_image": "images/SMR%20Mockups/Labels/tolfen.png",
+        "leaflet": "leaflets-smragro/products/Tolfenpyrad-15%-EC/Leaflet.pdf",
+        "image_alt": "TOLFEN - Tolfenpyrad 15% EC",
+        "description": "",
+        "composition": [],
+        "seo": {
+            "title": "",
+            "description": ""
+        },
+        "created": "2026-12-17",
+        "updated": "2026-12-17"
+    },
+    {
+        "slug": "metrozine",
+        "name": "METROZINE",
+        "chemical_name": "Pymetrozine 50% WG",
+        "category": "insecticides",
+        "status": "published",
+        "featured": false,
+        "order": 390,
+        "image": "images/SMR%20Mockups/Metrozine.png",
+        "label_image": "",
+        "leaflet": "leaflets-smragro/products/PYMETROZINE-50%-WG/Leaflet.pdf",
+        "image_alt": "METROZINE - Pymetrozine 50% WG",
+        "description": "",
+        "composition": [],
+        "seo": {
+            "title": "",
+            "description": ""
+        },
+        "created": "2026-12-17",
+        "updated": "2026-12-17"
+    },
+    {
+        "slug": "bounce",
+        "name": "BOUNCE",
+        "chemical_name": "Fipronil 80% WG",
+        "category": "insecticides",
+        "status": "published",
+        "featured": false,
+        "order": 400,
+        "image": "images/SMR%20Mockups/Bounce.png",
+        "label_image": "images/SMR%20Mockups/Labels/Bounce.png",
+        "leaflet": "leaflets-smragro/products/Fipronil-80%-WG/Leaflet.pdf",
+        "image_alt": "BOUNCE - Fipronil 80% WG",
+        "description": "",
+        "composition": [],
+        "seo": {
+            "title": "",
+            "description": ""
+        },
+        "created": "2026-12-17",
+        "updated": "2026-12-17"
+    },
+    {
+        "slug": "captain",
+        "name": "CAPTAIN",
+        "chemical_name": "Captan 70% + Hexaconazole 5% WP",
+        "category": "fungicides",
+        "status": "published",
+        "featured": false,
+        "order": 410,
+        "image": "images/SMR%20Mockups/Captain.png",
+        "label_image": "images/SMR%20Mockups/Labels/CAPTAIN%20POUCH.png",
+        "leaflet": "",
+        "image_alt": "CAPTAIN - Captan 70% + Hexaconazole 5% WP",
+        "description": "",
+        "composition": [],
+        "seo": {
+            "title": "",
+            "description": ""
+        },
+        "created": "2026-12-17",
+        "updated": "2026-12-17"
+    },
+    {
+        "slug": "safe",
+        "name": "SAFE",
+        "chemical_name": "Carbendazim 12% + Mancozeb 63% WP",
+        "category": "fungicides",
+        "status": "published",
+        "featured": false,
+        "order": 420,
+        "image": "images/SMR%20Mockups/Safe.png",
+        "label_image": "images/SMR%20Mockups/Labels/SAFE.png",
+        "leaflet": "leaflets-smragro/products/Carbendazim%2012%%20+%20Mancozeb%2063%%20WP/Carbendazim%2012%%20+%20Mancozeb%2063%%20WP%20Leaflet.pdf",
+        "image_alt": "SAFE - Carbendazim 12% + Mancozeb 63% WP",
+        "description": "",
+        "composition": [],
+        "seo": {
+            "title": "",
+            "description": ""
+        },
+        "created": "2026-12-17",
+        "updated": "2026-12-17"
+    },
+    {
+        "slug": "aven",
+        "name": "AVEN",
+        "chemical_name": "Hexaconazole 5% EC",
+        "category": "fungicides",
+        "status": "published",
+        "featured": false,
+        "order": 430,
+        "image": "images/SMR%20Mockups/Aven.png",
+        "label_image": "images/SMR%20Mockups/Labels/aven.png",
+        "leaflet": "leaflets-smragro/products/Hexaconazole-5%-EC/Leaflet.pdf",
+        "image_alt": "AVEN - Hexaconazole 5% EC",
+        "description": "",
+        "composition": [],
+        "seo": {
+            "title": "",
+            "description": ""
+        },
+        "created": "2026-12-17",
+        "updated": "2026-12-17"
+    },
+    {
+        "slug": "motto",
+        "name": "MOTTO",
+        "chemical_name": "Hexaconazole 5% SC",
+        "category": "fungicides",
+        "status": "published",
+        "featured": false,
+        "order": 440,
+        "image": "images/SMR%20Mockups/Motto.png",
+        "label_image": "",
+        "leaflet": "leaflets-smragro/products/Hexaconazole-5%-SC/Leaflet.pdf",
+        "image_alt": "MOTTO - Hexaconazole 5% SC",
+        "description": "",
+        "composition": [],
+        "seo": {
+            "title": "",
+            "description": ""
+        },
+        "created": "2026-12-17",
+        "updated": "2026-12-17"
+    },
+    {
+        "slug": "tribu",
+        "name": "TRIBU",
+        "chemical_name": "Tebuconazole 50% + Trifloxystrobin 25% WG",
+        "category": "fungicides",
+        "status": "published",
+        "featured": false,
+        "order": 450,
+        "image": "images/SMR%20Mockups/Tribu.png",
+        "label_image": "",
+        "leaflet": "leaflets-smragro/Leaflet%20Tebuconazole%2050%%20+%20Trifloxystrobin%2025%%20WG.pdf",
+        "image_alt": "TRIBU - Tebuconazole 50% + Trifloxystrobin 25% WG",
+        "description": "",
+        "composition": [],
+        "seo": {
+            "title": "",
+            "description": ""
+        },
+        "created": "2026-12-17",
+        "updated": "2026-12-17"
+    },
+    {
+        "slug": "tala",
+        "name": "TALA",
+        "chemical_name": "Metalaxy 8% + Mancozeb 64% WP",
+        "category": "fungicides",
+        "status": "published",
+        "featured": false,
+        "order": 460,
+        "image": "images/SMR%20Mockups/TALA.png",
+        "label_image": "images/SMR%20Mockups/Labels/TALA.png",
+        "leaflet": "",
+        "image_alt": "TALA - Metalaxy 8% + Mancozeb 64% WP",
+        "description": "",
+        "composition": [],
+        "seo": {
+            "title": "",
+            "description": ""
+        },
+        "created": "2026-12-17",
+        "updated": "2026-12-17"
+    },
+    {
+        "slug": "rori",
+        "name": "RORI",
+        "chemical_name": "Pyraclostrobin 20% WG",
+        "category": "fungicides",
+        "status": "published",
+        "featured": false,
+        "order": 470,
+        "image": "images/SMR%20Mockups/Rori.png",
+        "label_image": "images/SMR%20Mockups/Labels/RORI.png",
+        "leaflet": "leaflets-smragro/products/Pyraclostrobin-20%-WG/Leaflet.pdf",
+        "image_alt": "RORI - Pyraclostrobin 20% WG",
+        "description": "",
+        "composition": [],
+        "seo": {
+            "title": "",
+            "description": ""
+        },
+        "created": "2026-12-17",
+        "updated": "2026-12-17"
+    },
+    {
+        "slug": "fla",
+        "name": "FLA",
+        "chemical_name": "Tebuconazole 10% + Sulphur 65% WG",
+        "category": "fungicides",
+        "status": "published",
+        "featured": false,
+        "order": 480,
+        "image": "images/SMR%20Mockups/Fla.png",
+        "label_image": "",
+        "leaflet": "leaflets-smragro/products/Tebuconazole-10%-+-Sulphur-65%-WG/Leaflet.pdf",
+        "image_alt": "FLA - Tebuconazole 10% + Sulphur 65% WG",
+        "description": "",
+        "composition": [],
+        "seo": {
+            "title": "",
+            "description": ""
+        },
+        "created": "2026-12-17",
+        "updated": "2026-12-17"
+    },
+    {
+        "slug": "toyo",
+        "name": "TOYO",
+        "chemical_name": "Azoxystrobin 11% + tebuconazole 18.3% w/w SC",
+        "category": "fungicides",
+        "status": "published",
+        "featured": false,
+        "order": 490,
+        "image": "images/SMR%20Mockups/Toyo.png",
+        "label_image": "images/SMR%20Mockups/Labels/Toyo.png",
+        "leaflet": "leaflets-smragro/products/Azoxystrobin%2011%%20+%20Tebuconazole%2018.3%%20ww%20SC/Azoxystrobin%2011%%20+%20Tebuconazole%2018.3%%20ww%20SC%20Leaflet.pdf",
+        "image_alt": "TOYO - Azoxystrobin 11% + tebuconazole 18.3% w/w SC",
+        "description": "",
+        "composition": [],
+        "seo": {
+            "title": "",
+            "description": ""
+        },
+        "created": "2026-12-17",
+        "updated": "2026-12-17"
+    },
+    {
+        "slug": "gem",
+        "name": "GEM",
+        "chemical_name": "Chlorothalonil 75% WP",
+        "category": "fungicides",
+        "status": "published",
+        "featured": false,
+        "order": 500,
+        "image": "images/SMR%20Mockups/15477.png",
+        "label_image": "",
+        "leaflet": "",
+        "image_alt": "GEM - Chlorothalonil 75% WP",
+        "description": "",
+        "composition": [],
+        "seo": {
+            "title": "",
+            "description": ""
+        },
+        "created": "2026-12-17",
+        "updated": "2026-12-17"
+    },
+    {
+        "slug": "rout",
+        "name": "ROUT",
+        "chemical_name": "Thiophanate Methyl 70% WP",
+        "category": "fungicides",
+        "status": "published",
+        "featured": false,
+        "order": 510,
+        "image": "images/SMR%20Mockups/Rout%20Pouch.png",
+        "label_image": "images/SMR%20Mockups/Labels/ROUT.png",
+        "leaflet": "leaflets-smragro/products/Thiophanate-Methyl-70%-WP/Leaflet.pdf",
+        "image_alt": "ROUT - Thiophanate Methyl 70% WP",
+        "description": "",
+        "composition": [],
+        "seo": {
+            "title": "",
+            "description": ""
+        },
+        "created": "2026-12-17",
+        "updated": "2026-12-17"
+    },
+    {
+        "slug": "blast-kill",
+        "name": "BLAST KILL",
+        "chemical_name": "Tricyclazole 75% W.P",
+        "category": "fungicides",
+        "status": "published",
+        "featured": false,
+        "order": 520,
+        "image": "images/SMR%20Mockups/Blast%20Kill.png",
+        "label_image": "images/SMR%20Mockups/Labels/BLAST%20KIL.png",
+        "leaflet": "leaflets-smragro/products/Tricyclazole-75%-W.P/Leaflet.pdf",
+        "image_alt": "BLAST KILL - Tricyclazole 75% W.P",
+        "description": "",
+        "composition": [],
+        "seo": {
+            "title": "",
+            "description": ""
+        },
+        "created": "2026-12-17",
+        "updated": "2026-12-17"
+    },
+    {
+        "slug": "valid",
+        "name": "VALID",
+        "chemical_name": "Validamycin 3% L",
+        "category": "fungicides",
+        "status": "published",
+        "featured": false,
+        "order": 530,
+        "image": "images/SMR%20Mockups/Valid.png",
+        "label_image": "images/SMR%20Mockups/Labels/VALID.png",
+        "leaflet": "leaflets-smragro/products/Validamycin-3%-L/Leaflet.pdf",
+        "image_alt": "VALID - Validamycin 3% L",
+        "description": "",
+        "composition": [],
+        "seo": {
+            "title": "",
+            "description": ""
+        },
+        "created": "2026-12-17",
+        "updated": "2026-12-17"
+    },
+    {
+        "slug": "dare",
+        "name": "DARE",
+        "chemical_name": "Azoxystrobin 18.2% + Difenoconazole 11.4% SC",
+        "category": "fungicides",
+        "status": "published",
+        "featured": false,
+        "order": 540,
+        "image": "images/SMR%20Mockups/DARE.png",
+        "label_image": "",
+        "leaflet": "",
+        "image_alt": "DARE - Azoxystrobin 18.2% + Difenoconazole 11.4% SC",
+        "description": "",
+        "composition": [],
+        "seo": {
+            "title": "",
+            "description": ""
+        },
+        "created": "2026-12-17",
+        "updated": "2026-12-17"
+    },
+    {
+        "slug": "amira",
+        "name": "AMIRA",
+        "chemical_name": "Dimethomorph 50% WP",
+        "category": "fungicides",
+        "status": "published",
+        "featured": false,
+        "order": 550,
+        "image": "images/SMR%20Mockups/45788.png",
+        "label_image": "",
+        "leaflet": "",
+        "image_alt": "AMIRA - Dimethomorph 50% WP",
+        "description": "",
+        "composition": [],
+        "seo": {
+            "title": "",
+            "description": ""
+        },
+        "created": "2026-12-17",
+        "updated": "2026-12-17"
+    },
+    {
+        "slug": "a-zine",
+        "name": "A-ZINE",
+        "chemical_name": "Atrazine 50% W.P",
+        "category": "herbicides",
+        "status": "published",
+        "featured": false,
+        "order": 560,
+        "image": "images/SMR%20Mockups/A-Zine.png",
+        "label_image": "images/SMR%20Mockups/Labels/AZINE.png",
+        "leaflet": "leaflets-smragro/products/Atrazine%2050%%20W.P/Atrazine%2050%%20W.P%20Leaflet.pdf",
+        "image_alt": "A-ZINE - Atrazine 50% W.P",
+        "description": "",
+        "composition": [],
+        "seo": {
+            "title": "",
+            "description": ""
+        },
+        "created": "2026-12-17",
+        "updated": "2026-12-17"
+    },
+    {
+        "slug": "mandla",
+        "name": "MANDLA",
+        "chemical_name": "Butachlor 50% EC",
+        "category": "herbicides",
+        "status": "published",
+        "featured": false,
+        "order": 570,
+        "image": "images/SMR%20Mockups/Mandla.png",
+        "label_image": "",
+        "leaflet": "leaflets-smragro/products/Butachlor%2050%%20EC/Butachlor%2050%%20EC%20Leaflet.pdf",
+        "image_alt": "MANDLA - Butachlor 50% EC",
+        "description": "",
+        "composition": [],
+        "seo": {
+            "title": "",
+            "description": ""
+        },
+        "created": "2026-12-17",
+        "updated": "2026-12-17"
+    },
+    {
+        "slug": "tomar",
+        "name": "TOMAR",
+        "chemical_name": "Glufosinate Ammonium 13.5% w/w SL",
+        "category": "herbicides",
+        "status": "published",
+        "featured": false,
+        "order": 580,
+        "image": "images/SMR%20Mockups/Tomar.png",
+        "label_image": "images/SMR%20Mockups/Labels/TOMAR.png",
+        "leaflet": "",
+        "image_alt": "TOMAR - Glufosinate Ammonium 13.5% w/w SL",
+        "description": "",
+        "composition": [],
+        "seo": {
+            "title": "",
+            "description": ""
+        },
+        "created": "2026-12-17",
+        "updated": "2026-12-17"
+    },
+    {
+        "slug": "lucas",
+        "name": "LUCAS",
+        "chemical_name": "Imazethapyr 10% SL",
+        "category": "herbicides",
+        "status": "published",
+        "featured": false,
+        "order": 590,
+        "image": "images/SMR%20Mockups/Lucas.png",
+        "label_image": "images/SMR%20Mockups/Labels/Lucas.png",
+        "leaflet": "",
+        "image_alt": "LUCAS - Imazethapyr 10% SL",
+        "description": "",
+        "composition": [],
+        "seo": {
+            "title": "",
+            "description": ""
+        },
+        "created": "2026-12-17",
+        "updated": "2026-12-17"
+    },
+    {
+        "slug": "tomar-metribuzin-70-w-p",
+        "name": "TOMAR",
+        "chemical_name": "Metribuzin 70% W.P",
+        "category": "herbicides",
+        "status": "published",
+        "featured": false,
+        "order": 600,
+        "image": "images/SMR%20Mockups/Tomar.png",
+        "label_image": "images/SMR%20Mockups/Labels/TOMAR.png",
+        "leaflet": "",
+        "image_alt": "TOMAR - Metribuzin 70% W.P",
+        "description": "",
+        "composition": [],
+        "seo": {
+            "title": "",
+            "description": ""
+        },
+        "created": "2026-12-17",
+        "updated": "2026-12-17"
+    },
+    {
+        "slug": "tomar-penoxsulam-1-02-cyhalofop-butyl-5-1-od",
+        "name": "TOMAR",
+        "chemical_name": "Penoxsulam 1.02% + Cyhalofop-Butyl 5.1% OD",
+        "category": "herbicides",
+        "status": "published",
+        "featured": false,
+        "order": 610,
+        "image": "images/SMR%20Mockups/Tomar.png",
+        "label_image": "images/SMR%20Mockups/Labels/TOMAR.png",
+        "leaflet": "leaflets-smragro/leaflet-Penoxsulam%201.02%%20+%20Cyhalofop-Butyl%205.1%%20OD%20(3).pdf",
+        "image_alt": "TOMAR - Penoxsulam 1.02% + Cyhalofop-Butyl 5.1% OD",
+        "description": "",
+        "composition": [],
+        "seo": {
+            "title": "",
+            "description": ""
+        },
+        "created": "2026-12-17",
+        "updated": "2026-12-17"
+    },
+    {
+        "slug": "penny",
+        "name": "PENNY",
+        "chemical_name": "Pretilachlor 50% EC",
+        "category": "herbicides",
+        "status": "published",
+        "featured": false,
+        "order": 620,
+        "image": "images/SMR%20Mockups/Penny.png",
+        "label_image": "images/SMR%20Mockups/Labels/PENNY.png",
+        "leaflet": "",
+        "image_alt": "PENNY - Pretilachlor 50% EC",
+        "description": "",
+        "composition": [],
+        "seo": {
+            "title": "",
+            "description": ""
+        },
+        "created": "2026-12-17",
+        "updated": "2026-12-17"
+    },
+    {
+        "slug": "toyoda",
+        "name": "TOYODA",
+        "chemical_name": "Pyrithiobac Sodium 10% EC",
+        "category": "herbicides",
+        "status": "published",
+        "featured": false,
+        "order": 630,
+        "image": "images/SMR%20Mockups/Toyoda.png",
+        "label_image": "",
+        "leaflet": "",
+        "image_alt": "TOYODA - Pyrithiobac Sodium 10% EC",
+        "description": "",
+        "composition": [],
+        "seo": {
+            "title": "",
+            "description": ""
+        },
+        "created": "2026-12-17",
+        "updated": "2026-12-17"
+    },
+    {
+        "slug": "dutton-pro",
+        "name": "DUTTON PRO",
+        "chemical_name": "Quizalofop-Ethyl 10% EC",
+        "category": "herbicides",
+        "status": "published",
+        "featured": false,
+        "order": 640,
+        "image": "images/SMR%20Mockups/Dutton%20pro.png",
+        "label_image": "",
+        "leaflet": "",
+        "image_alt": "DUTTON PRO - Quizalofop-Ethyl 10% EC",
+        "description": "",
+        "composition": [],
+        "seo": {
+            "title": "",
+            "description": ""
+        },
+        "created": "2026-12-17",
+        "updated": "2026-12-17"
+    },
+    {
+        "slug": "themba",
+        "name": "THEMBA",
+        "chemical_name": "Tembotrione 34.4% w/w SC",
+        "category": "herbicides",
+        "status": "published",
+        "featured": false,
+        "order": 650,
+        "image": "images/SMR%20Mockups/Themba.png",
+        "label_image": "",
+        "leaflet": "leaflets-smragro/products/Tembotrione-34.4%-ww-SC/Leaflet.pdf",
+        "image_alt": "THEMBA - Tembotrione 34.4% w/w SC",
+        "description": "",
+        "composition": [],
+        "seo": {
+            "title": "",
+            "description": ""
+        },
+        "created": "2026-12-17",
+        "updated": "2026-12-17"
+    },
+    {
+        "slug": "dutton",
+        "name": "DUTTON",
+        "chemical_name": "Quizalofop-Ethyl 5% EC",
+        "category": "herbicides",
+        "status": "published",
+        "featured": false,
+        "order": 660,
+        "image": "images/SMR%20Mockups/Dutton.png",
+        "label_image": "",
+        "leaflet": "",
+        "image_alt": "DUTTON - Quizalofop-Ethyl 5% EC",
+        "description": "",
+        "composition": [],
+        "seo": {
+            "title": "",
+            "description": ""
+        },
+        "created": "2026-12-17",
+        "updated": "2026-12-17"
+    },
+    {
+        "slug": "trimmer",
+        "name": "TRIMMER",
+        "chemical_name": "Topramezobe 336 g/I (W/V) SC",
+        "category": "herbicides",
+        "status": "published",
+        "featured": false,
+        "order": 670,
+        "image": "images/SMR%20Mockups/Trimmer.png",
+        "label_image": "",
+        "leaflet": "",
+        "image_alt": "TRIMMER - Topramezobe 336 g/I (W/V) SC",
+        "description": "",
+        "composition": [],
+        "seo": {
+            "title": "",
+            "description": ""
+        },
+        "created": "2026-12-17",
+        "updated": "2026-12-17"
+    },
+    {
+        "slug": "ikigai",
+        "name": "IKIGAI",
+        "chemical_name": "GIBBERELLIC ACID 0.001% L",
+        "category": "plant-growth-regulators",
+        "status": "published",
+        "featured": false,
+        "order": 680,
+        "image": "images/SMR%20Mockups/IKIGAI.png",
+        "label_image": "images/SMR%20Mockups/Labels/Ikigai.png",
+        "leaflet": "leaflets-smragro/products/Gibberellic-Acid-0.001%-L/Leaflet.pdf",
+        "image_alt": "IKIGAI - GIBBERELLIC ACID 0.001% L",
+        "description": "",
+        "composition": [],
+        "seo": {
+            "title": "",
+            "description": ""
+        },
+        "created": "2026-12-17",
+        "updated": "2026-12-17"
+    },
+    {
+        "slug": "aapo",
+        "name": "AAPO",
+        "chemical_name": "PACLOBUTRAZOLE 40% SC",
+        "category": "plant-growth-regulators",
+        "status": "published",
+        "featured": false,
+        "order": 690,
+        "image": "images/SMR%20Mockups/aapo.png",
+        "label_image": "",
+        "leaflet": "",
+        "image_alt": "AAPO - PACLOBUTRAZOLE 40% SC",
+        "description": "",
+        "composition": [],
+        "seo": {
+            "title": "",
+            "description": ""
+        },
+        "created": "2026-12-17",
+        "updated": "2026-12-17"
+    },
+    {
+        "slug": "black-magic",
+        "name": "BLACK MAGIC",
+        "chemical_name": "",
+        "category": "biostimulants",
+        "status": "published",
+        "featured": false,
+        "order": 700,
+        "image": "images/SMR%20Mockups/Black%20Magic.png",
+        "label_image": "",
+        "leaflet": "",
+        "image_alt": "BLACK MAGIC",
+        "description": "",
+        "composition": [],
+        "seo": {
+            "title": "",
+            "description": ""
+        },
+        "created": "2026-12-17",
+        "updated": "2026-12-17"
+    },
+    {
+        "slug": "lift",
+        "name": "LIFT",
+        "chemical_name": "",
+        "category": "biostimulants",
+        "status": "published",
+        "featured": false,
+        "order": 710,
+        "image": "images/SMR%20Mockups/Lift.png",
+        "label_image": "",
+        "leaflet": "",
+        "image_alt": "LIFT",
+        "description": "",
+        "composition": [],
+        "seo": {
+            "title": "",
+            "description": ""
+        },
+        "created": "2026-12-17",
+        "updated": "2026-12-17"
+    },
+    {
+        "slug": "smr-magnisium",
+        "name": "SMR MAGNISIUM",
+        "chemical_name": "Magnesium Sulphate (9.6% Mg)",
+        "category": "fertilizers",
+        "status": "published",
+        "featured": false,
+        "order": 720,
+        "image": "images/SMR%20Mockups/Magnisum.png",
+        "label_image": "",
+        "leaflet": "",
+        "image_alt": "SMR MAGNISIUM - Magnesium Sulphate (9.6% Mg)",
+        "description": "",
+        "composition": [],
+        "seo": {
+            "title": "",
+            "description": ""
+        },
+        "created": "2026-12-17",
+        "updated": "2026-12-17"
+    },
+    {
+        "slug": "2-star",
+        "name": "2-STAR",
+        "chemical_name": "Potassium Scheonite K2O (23%) MgO (11%)",
+        "category": "fertilizers",
+        "status": "published",
+        "featured": false,
+        "order": 730,
+        "image": "images/SMR%20Mockups/2%20Star.png",
+        "label_image": "",
+        "leaflet": "",
+        "image_alt": "2-STAR - Potassium Scheonite K2O (23%) MgO (11%)",
+        "description": "",
+        "composition": [],
+        "seo": {
+            "title": "",
+            "description": ""
+        },
+        "created": "2026-12-17",
+        "updated": "2026-12-17"
+    },
+    {
+        "slug": "prasie",
+        "name": "PRASIE",
+        "chemical_name": "N-P-K (19-19-19)",
+        "category": "fertilizers",
+        "status": "published",
+        "featured": false,
+        "order": 740,
+        "image": "images/SMR%20Mockups/Praise.png",
+        "label_image": "",
+        "leaflet": "",
+        "image_alt": "PRASIE - N-P-K (19-19-19)",
+        "description": "",
+        "composition": [],
+        "seo": {
+            "title": "",
+            "description": ""
+        },
+        "created": "2026-12-17",
+        "updated": "2026-12-17"
     },
     {
         "slug": "rank",
         "name": "RANK",
-        "subtitle": "CALCIUM NITRATE Ca15.5%, N 15.5%",
-        "category": "secondary-nutrients",
+        "chemical_name": "Calcium Nitrate (Ca 18.5% , N 15.5%)",
+        "category": "fertilizers",
         "status": "published",
-        "featured": true,
-        "order": 60,
-        "image": "images/rank_prod.png",
-        "image_alt": "RANK CALCIUM NITRATE Ca15.5%, N 15.5% pack",
-        "intro": [
-            "Jagathi Rank Calcium Nitrate â€“ Solution Grade is fully water soluble granular fertilizer, a highly efficient source of available Calcium and Nitrogen for plants. Calcium is â€œquality nutrientâ€ that enhances yield quality and prolong shelf life of the yield. Calcium is immobile in the plant; it has to be throughout growth season to maintain adequate levels in plant tissues and to ensure proper development. The Nitrate Nitrogen in Calcium Nitrate is readily absorbed by the plant and improves the efficiency of calcium uptake."
-        ],
-        "advantages_title": "Advantages of Srusti Calcium Nitrate:",
-        "advantages": [
-            "Dense granular fertilizer which dissolves quickly and completely in water",
-            "Improves cell wall leading to better quality, shelf life of marketable produce",
-            "Helps plants for tolerance to diseases and insect infection due to cell strength. It prevents cracking,rotting of fruit and vegetables",
-            "Contains Nitrogen in Nitrate form, a preferred source for most of fruits and field crops",
-            "Being highly soluble provides rapidly available Calcium along with Nitrogen",
-            "Virtually free from chloride, sodium and other harmful elements for plants"
-        ],
-        "crops": [
-            "Tomatoes",
-            "Onions",
-            "Fruit crops",
-            "Potatoâ€™s",
-            "Cole crops etc"
-        ],
-        "outro": [],
-        "composition": [
-            {
-                "parameter": "Total Nitrogen (as N)",
-                "value": "15.5% min"
-            },
-            {
-                "parameter": "Nitrate Nitrogen (as NO3)",
-                "value": "14.4 % max"
-            },
-            {
-                "parameter": "Ammoniacal Nitrogen (as NH4)",
-                "value": "1.1 % max"
-            },
-            {
-                "parameter": "Water Soluble Calcium (as CaO)",
-                "value": "18.8 % min"
-            },
-            {
-                "parameter": "Water Insolubles",
-                "value": "1.5 % max"
-            }
-        ],
-        "seo": {
-            "title": "",
-            "description": ""
-        },
-        "created": "2026-12-16",
-        "updated": "2026-12-16"
-    },
-    {
-        "slug": "star",
-        "name": "2-STAR",
-        "subtitle": "POTASSIUM SCHOENITE K2O 23% MgO 11%",
-        "category": "secondary-nutrients",
-        "status": "published",
-        "featured": true,
-        "order": 70,
-        "image": "images/big_2star_prod.webp",
-        "image_alt": "2-STAR POTASSIUM SCHOENITE K2O 23% MgO 11% pack",
-        "intro": [
-            "Jagathi Potassium Schoenite supplies two vital plant nutrients â€” potassium and magnesium. (23.0% K2O and 11% MgO). It is a homogeneous, crystalline powder. Widely used on sensitive vegetable and fruit crops that requires high Potash and Magnesium rates, but do not tolerate high levels of Sodium and chloride or soluble salts. Often used as a source of potassium and Magnesium in high-quality.",
-            "Jagathi MAP is not only an efficient source of phosphorous but also facilitates plant uptake of the phosphorous naturally present in the soil. This is due to the ammonium (NH4+) in MAP, which lowers the pH in the root zone and thus enhances phosphorous availability Crops: Fruit trees, Vegetables, Cash crops, Sugar crops, plantation crops. Hydroponics, Tobacco etc."
-        ],
-        "advantages_title": "",
-        "advantages": [
-            "Free-flowing, crystalline powder which dissolves speedily and completely in water",
-            "Water-soluble fertilizer containing Potassium, Magnesium.",
-            "Maintain vital green pigment necessary for sugar manufacturing in plants.",
-            "Improves the yield and quality of fruit crops",
-            "Virtually free from chloride, sodium and other harmful elements for plants"
-        ],
-        "crops": [],
-        "outro": [],
-        "composition": [
-            {
-                "parameter": "Potash Content (as K2O)",
-                "value": "23 % min"
-            },
-            {
-                "parameter": "Sulphur (as S)",
-                "value": "22% min"
-            },
-            {
-                "parameter": "Magnesium (as Mg)",
-                "value": "11 % max"
-            }
-        ],
-        "seo": {
-            "title": "",
-            "description": ""
-        },
-        "created": "2026-12-16",
-        "updated": "2026-12-16"
-    },
-    {
-        "slug": "magsul",
-        "name": "SMR MAG SUL",
-        "subtitle": "9.6%Mg",
-        "category": "secondary-nutrients",
-        "status": "published",
-        "featured": true,
-        "order": 80,
-        "image": "images/big_smr_mag_prod.webp",
-        "image_alt": "SMR MAG SUL 9.6%Mg pack",
-        "intro": [
-            "We supply Magnesium Sulphate Hepta-hydrate MgSO4â€¢7H2O that is a chemical compound containing magnesium, Sulphur in soluble form. Magnesium in Agriculture: The magnesium Sulphate hepta-hydrate is largely used in agriculture as a secondary nutrient for giving chlorophyll effect to the plant."
-        ],
-        "advantages_title": "Applications :",
-        "advantages": [
-            "Pure",
-            "Effective",
-            "Precise pH value",
-            "Accurate composition"
-        ],
-        "crops": [
-            "Field crops",
-            "Fruit crops",
-            "Cotton",
-            "Sugarcane",
-            "Hydroponics"
-        ],
-        "outro": [],
-        "composition": [],
-        "seo": {
-            "title": "",
-            "description": ""
-        },
-        "created": "2026-12-16",
-        "updated": "2026-12-16"
-    },
-    {
-        "slug": "boron",
-        "name": "SMR - BORON",
-        "subtitle": "Disodium Octa Borate Tetra Hydrate 20%B",
-        "category": "micro-nutrients",
-        "status": "published",
-        "featured": true,
-        "order": 90,
-        "image": "images/big_smrboron_prod.webp",
-        "image_alt": "SMR - BORON Disodium Octa Borate Tetra Hydrate 20%B pack",
-        "intro": [
-            "SMR Boron is an excellent & unique source of Boronfor plant growth to prevent Boron deficiency and maintenance fertilization. Amongst all the nutrients required by the plant B directly influence on crop yield and quality. Crops: Tobacco, Cotton, Chillies, Cereals, Pulses, Oils seeds, Fruit crops, Onions, Hydroponics etc."
-        ],
-        "advantages_title": "Advantages of SMR-Boron (Di-Sodium Oct Borate Tetra Hydrate)20%B :",
-        "advantages": [
-            "Highly soluble",
-            "No impurities",
-            "Improves New cell formation",
-            "Improves Pollination",
-            "Avoids fruit dropping and cracking"
-        ],
-        "crops": [],
-        "outro": [],
-        "composition": [],
-        "seo": {
-            "title": "",
-            "description": ""
-        },
-        "created": "2026-12-16",
-        "updated": "2026-12-16"
-    },
-    {
-        "slug": "zinc",
-        "name": "SMR ZINC",
-        "subtitle": "Chelated Zinc 12%",
-        "category": "micro-nutrients",
-        "status": "published",
-        "featured": true,
-        "order": 100,
-        "image": "images/big_smrzinc_prod.webp",
-        "image_alt": "SMR ZINC Chelated Zinc 12% pack",
-        "intro": [
-            "Chelate is a special organic compound in which Zinc ions remains bound or clawed (Ligand). This prevents the conversion of Zinc ion into insoluble compounds when it comes in contact with other compounds in soil or in the plant. Zinc is an important nutrient for plant growth. Zinc deficiency result in interveinal chlorosis, retarded growth and low quality crop. Therefore, Zinc EDTA widely used in agriculture as Zinc fertilizer to supply Zinc ion to the plants. Zinc chelation is so important because it makes Zinc ions more available for uptake by plants. Positively charged Zn+2, readily react with negatively charged hydroxide ions (OH-), making them unavailable to plants. OH-ions are abundant in alkaline or neutral soils and soil-less Medias. The ligand coats the Zinc ion, protecting it from the surrounding OH- ions. The complex is then easily taken up by the plant, where it is degraded and consumed as micronutrient. Are become rapidly unavailable to the plant in the soil. During fertigation these salts are react with Ca and Phosphates, which leads to precipitate and clog drippers. Chelate Form is 100% Water Soluble and readily available to the plants Physical appearance : Free flowing crystalline powder Zinc content (Expressed as Zinc), percent by weight minimum in the form of Zn-EDTA : 12.0 Lead percent by weight Max.: 0.003 pH : 6.0-6.5 Crops: Tobacco, Cotton, Chillies, Cereals, Pulses, Oils seeds, Fruit crops, Onions, Hydroponics etc For more details please contact: gnpl@greengrownutrients.com"
-        ],
-        "advantages_title": "How Does a Chelate Work?",
-        "advantages": [
-            "Zn EDTA is at least three times more effective than Zinc Sulphate in so far as uptake is concerned.",
-            "Zn EDTA easily translocated within the plants, because unlike Zinc Sulphate it is partly systemic.",
-            "Because of its organic structure chelates are readily absorbed by roots and easily assimilated within the plant",
-            "system. Example: Zinc Sulphate, Zinc may accumulate in the soil when reacting with phosphate in the soil or in the plant. Chelated Zinc therefore does not get locked in the soil.",
-            "Zn EDTA can be easily combined with N-P-K foliar spraying or any other micro-nutrient without forming any insoluble precipitate.",
-            "Zn EDTA can easily apply through drip irrigation along with other water soluble fertilizers.",
-            "Zn EDTA is also compatible with other agrochemicals."
-        ],
-        "crops": [],
-        "outro": [],
-        "composition": [],
-        "seo": {
-            "title": "",
-            "description": ""
-        },
-        "created": "2026-12-16",
-        "updated": "2026-12-16"
-    },
-    {
-        "slug": "ultramax",
-        "name": "ULTRAMAX",
-        "subtitle": "Micro Nutrient Mixture",
-        "category": "micro-nutrients",
-        "status": "draft",
         "featured": false,
-        "order": 110,
-        "image": "images/big_ultramax_prod.webp",
-        "image_alt": "ULTRAMAX micro nutrient mixture pack",
-        "intro": [],
-        "advantages_title": "",
-        "advantages": [],
-        "crops": [],
-        "outro": [],
+        "order": 750,
+        "image": "images/SMR%20Mockups/Rank.png",
+        "label_image": "",
+        "leaflet": "",
+        "image_alt": "RANK - Calcium Nitrate (Ca 18.5% , N 15.5%)",
+        "description": "",
         "composition": [],
         "seo": {
             "title": "",
             "description": ""
         },
-        "created": "2026-12-16",
-        "updated": "2026-12-16"
+        "created": "2026-12-17",
+        "updated": "2026-12-17"
+    },
+    {
+        "slug": "zest",
+        "name": "ZEST",
+        "chemical_name": "Mono Potassium Phosphate N-P-K (0-52-34)",
+        "category": "fertilizers",
+        "status": "published",
+        "featured": false,
+        "order": 760,
+        "image": "images/SMR%20Mockups/Zest.png",
+        "label_image": "",
+        "leaflet": "",
+        "image_alt": "ZEST - Mono Potassium Phosphate N-P-K (0-52-34)",
+        "description": "",
+        "composition": [],
+        "seo": {
+            "title": "",
+            "description": ""
+        },
+        "created": "2026-12-17",
+        "updated": "2026-12-17"
+    },
+    {
+        "slug": "emerald",
+        "name": "EMERALD",
+        "chemical_name": "Potassium Nitrate N-P-K (13-0-45)",
+        "category": "fertilizers",
+        "status": "published",
+        "featured": false,
+        "order": 770,
+        "image": "images/SMR%20Mockups/Emerald.png",
+        "label_image": "",
+        "leaflet": "",
+        "image_alt": "EMERALD - Potassium Nitrate N-P-K (13-0-45)",
+        "description": "",
+        "composition": [],
+        "seo": {
+            "title": "",
+            "description": ""
+        },
+        "created": "2026-12-17",
+        "updated": "2026-12-17"
+    },
+    {
+        "slug": "smr-boron",
+        "name": "SMR BORON",
+        "chemical_name": "Di-Sodium Octaborate Tetrahydrate",
+        "category": "fertilizers",
+        "status": "published",
+        "featured": false,
+        "order": 780,
+        "image": "images/SMR%20Mockups/Smr%20Boron.png",
+        "label_image": "",
+        "leaflet": "",
+        "image_alt": "SMR BORON - Di-Sodium Octaborate Tetrahydrate",
+        "description": "",
+        "composition": [],
+        "seo": {
+            "title": "",
+            "description": ""
+        },
+        "created": "2026-12-17",
+        "updated": "2026-12-17"
+    },
+    {
+        "slug": "noble",
+        "name": "NOBLE",
+        "chemical_name": "Mono Ammonium Phosphate N-P-K (12-61-0)",
+        "category": "fertilizers",
+        "status": "published",
+        "featured": false,
+        "order": 790,
+        "image": "images/SMR%20Mockups/Noble.png",
+        "label_image": "",
+        "leaflet": "",
+        "image_alt": "NOBLE - Mono Ammonium Phosphate N-P-K (12-61-0)",
+        "description": "",
+        "composition": [],
+        "seo": {
+            "title": "",
+            "description": ""
+        },
+        "created": "2026-12-17",
+        "updated": "2026-12-17"
+    },
+    {
+        "slug": "lush",
+        "name": "LUSH",
+        "chemical_name": "Potassium Sulphate N-P-K (0-0-50)",
+        "category": "fertilizers",
+        "status": "published",
+        "featured": false,
+        "order": 800,
+        "image": "images/SMR%20Mockups/Lush.png",
+        "label_image": "",
+        "leaflet": "",
+        "image_alt": "LUSH - Potassium Sulphate N-P-K (0-0-50)",
+        "description": "",
+        "composition": [],
+        "seo": {
+            "title": "",
+            "description": ""
+        },
+        "created": "2026-12-17",
+        "updated": "2026-12-17"
+    },
+    {
+        "slug": "s-max",
+        "name": "S-MAX",
+        "chemical_name": "Micronutrient Mixture Fertilizer",
+        "category": "fertilizers",
+        "status": "published",
+        "featured": false,
+        "order": 810,
+        "image": "images/SMR%20Mockups/S%20Max.png",
+        "label_image": "",
+        "leaflet": "",
+        "image_alt": "S-MAX - Micronutrient Mixture Fertilizer",
+        "description": "",
+        "composition": [],
+        "seo": {
+            "title": "",
+            "description": ""
+        },
+        "created": "2026-12-17",
+        "updated": "2026-12-17"
+    },
+    {
+        "slug": "smr-zinc",
+        "name": "SMR ZINC",
+        "chemical_name": "Atrazine 50% W.P",
+        "category": "fertilizers",
+        "status": "published",
+        "featured": false,
+        "order": 820,
+        "image": "images/SMR%20Mockups/Smr%20Zinc.png",
+        "label_image": "",
+        "leaflet": "leaflets-smragro/products/Atrazine%2050%%20W.P/Atrazine%2050%%20W.P%20Leaflet.pdf",
+        "image_alt": "SMR ZINC - Atrazine 50% W.P",
+        "description": "",
+        "composition": [],
+        "seo": {
+            "title": "",
+            "description": ""
+        },
+        "created": "2026-12-17",
+        "updated": "2026-12-17"
+    },
+    {
+        "slug": "zion",
+        "name": "ZION",
+        "chemical_name": "Zinc Oxide Suspension Concentrate (39.5% Zn)",
+        "category": "fertilizers",
+        "status": "published",
+        "featured": false,
+        "order": 830,
+        "image": "images/SMR%20Mockups/Zion.png",
+        "label_image": "",
+        "leaflet": "",
+        "image_alt": "ZION - Zinc Oxide Suspension Concentrate (39.5% Zn)",
+        "description": "",
+        "composition": [],
+        "seo": {
+            "title": "",
+            "description": ""
+        },
+        "created": "2026-12-17",
+        "updated": "2026-12-17"
+    },
+    {
+        "slug": "cm-boost",
+        "name": "CM BOOST",
+        "chemical_name": "Calcium Nitrate Fortified With Magnesium",
+        "category": "fertilizers",
+        "status": "published",
+        "featured": false,
+        "order": 840,
+        "image": "images/SMR%20Mockups/CM%20BOOST.png",
+        "label_image": "",
+        "leaflet": "",
+        "image_alt": "CM BOOST - Calcium Nitrate Fortified With Magnesium",
+        "description": "",
+        "composition": [],
+        "seo": {
+            "title": "",
+            "description": ""
+        },
+        "created": "2026-12-17",
+        "updated": "2026-12-17"
+    },
+    {
+        "slug": "k-sulf",
+        "name": "K-SULF",
+        "chemical_name": "Potassium Thiosulphate",
+        "category": "fertilizers",
+        "status": "published",
+        "featured": false,
+        "order": 850,
+        "image": "images/SMR%20Mockups/K%20Sulf.png",
+        "label_image": "",
+        "leaflet": "",
+        "image_alt": "K-SULF - Potassium Thiosulphate",
+        "description": "",
+        "composition": [],
+        "seo": {
+            "title": "",
+            "description": ""
+        },
+        "created": "2026-12-17",
+        "updated": "2026-12-17"
     }
 ]
